@@ -4,7 +4,7 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-23
 verified: 2026-11-17
 tags: [flag-theory, perpetual-traveler, harry-schultz, w-g-hill, jurisdictional-arbitrage, exit, mobility, investment-migration, sovereign-individual, bitcoin, self-custody]
 aliases: [flag theory, Three Flag Theory, Three Flags, Five Flags, flag strategy, perpetual traveler, perpetual traveller, permanent tourist, prior taxpayer, jurisdictional arbitrage]
@@ -118,6 +118,8 @@ Cyberspace still has a physical floor. [[julian-assange|Assange]] notes that the
 - [[agorism-and-counter-economics|Agorism and Counter-Economics]] - exit by routing around the state where one stands
 - [[financial-surveillance|Financial Surveillance]] - the information-sharing regime said to have ended the opaque PT
 - [[libertarianism|Libertarianism]] - topic map for the exit strategies this article belongs to
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 

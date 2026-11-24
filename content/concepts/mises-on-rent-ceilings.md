@@ -3,7 +3,7 @@ title: "Mises on Rent Ceilings"
 volatility: warm
 category: concept
 created: 2026-05-16
-updated: 2026-06-25
+updated: 2026-11-23
 verified: 2026-06-25
 tags: [mises, rent-control, price-control, housing, vienna, austrian-economics]
 summary: "Mises on rent control: a ceiling below the market rent produces an immediate housing shortage, illustrated by interwar Vienna where suppressed rents left no affordable dwellings despite a shrinking population."
@@ -53,6 +53,7 @@ Left in place, the ceiling sets off the cumulative dynamic the [[price-controls|
 - [[intervention-taxonomy|Rothbard's Taxonomy of Intervention]] - Rothbard's three-way classification of coercive intervention in Power and Market
 - [[government-provision-and-the-conservation-appeal|Government Provision and the Conservation Appeal]] - Where the state both supplies a utility good and runs save-water or save-energy campaigns, the conservation appeal is the symptom of a compulsory monopoly that prices its output below market-clearing
 - [[price-controls|Price Controls]] - Concept page: legal price maxima or minima override the clearing price — ceilings produce shortages, floors produce surpluses, and a consistent policy of control collapses into central planning.
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 

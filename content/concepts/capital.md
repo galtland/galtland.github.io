@@ -3,7 +3,7 @@ title: "Capital"
 volatility: cold
 category: concept
 created: 2026-06-15
-updated: 2026-06-19
+updated: 2026-11-23
 verified: 2026-06-19
 confidence: high
 tags: [austrian-economics, capital-theory, capital-goods, saving, investment, time-preference, production-structure, factors-of-production, interest, capital-value, economic-calculation, bohm-bawerk, murray-n-rothbard]
@@ -89,6 +89,7 @@ Capital theory is the analytical hinge between Austrian microeconomics and the w
 - [[subjective-value-vs-the-labor-theory-of-value|The Subjective Theory of Value vs. the Labor Theory of Value]] - The clash between value as objective embodied labor (Marx) and value as the subjective, marginal importance imputed by acting individuals (Menger, Böhm-Bawerk, Mises).
 - [[austrian-economics-vs-keynesianism|Austrian Economics vs Keynesianism]] - Why Hayek and Rothbard hold that the Keynesian cure is the Austrian disease — and why reasoning in aggregates can't see it.
 - [[austrian-economics-vs-the-chicago-school|Austrian Economics vs. the Chicago School]] - Two free-market schools, one fault line: Friedman's rule-bound managed money against Mises and Rothbard's claim that managing money at all is the disease
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 

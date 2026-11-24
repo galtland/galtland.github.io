@@ -3,7 +3,7 @@ title: "Austrian Economics"
 volatility: warm
 category: topic
 created: 2026-04-21
-updated: 2026-08-30
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [austrian-economics, economics, praxeology, intervention, calculation-problem, knowledge-problem, business-cycle]
 aliases: [Austrian School, Austrian School of Economics]
@@ -61,6 +61,7 @@ New to this hub? Read these five, in order:
 - [[murray-n-rothbard|Murray N. Rothbard]] - heir who systematized the Misesian framework
 - [[hans-hermann-hoppe|Hans-Hermann Hoppe]] - property-theoretic restater of the comparative-systems analysis
 - [[praxeology|Praxeology]] - methodological core of the school
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - rent as the price of a durable good's services, and capital value as the discounted sum of rents
 - [[economic-calculation-problem|Economic Calculation Problem]] - the school's distinctive critique of socialism
 - [[knowledge-problem|Knowledge Problem]] - Hayek's complementary epistemic critique
 - [[austrian-business-cycle-theory|Austrian Business Cycle Theory]] - the school's macroeconomic theory

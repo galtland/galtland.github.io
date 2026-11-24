@@ -4,7 +4,7 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-07-03
-updated: 2026-11-17
+updated: 2026-11-23
 verified: 2026-07-03
 tags: [self-custody, private-keys, bitcoin, censorship-resistance, bearer-asset, custodial, not-your-keys, cypherpunk, hard-money]
 aliases: [Self-Custody, self custody, not your keys not your coins, private key custody, non-custodial, hold your own keys]
@@ -47,6 +47,7 @@ The custody gap is the strongest empirical point in the critique of crypto's pol
 - [[seasteading-and-network-states|Seasteading and Network States]] - Two proposals for building new polities that compete with the nation-state: floating ocean settlements (seasteading) and internet communities that crowdfund territory and seek recognition (network states).
 - [[financial-surveillance|Financial Surveillance]]
 - [[flag-theory|Flag Theory]] - self-custodied bitcoin as the asset flag no single government can freeze
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 

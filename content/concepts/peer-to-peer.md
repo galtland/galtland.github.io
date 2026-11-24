@@ -4,7 +4,7 @@ volatility: cold
 category: concept
 compiled-from: conversation
 created: 2026-07-16
-updated: 2026-07-16
+updated: 2026-11-23
 verified: 2026-07-16
 confidence: high
 tags: [peer-to-peer, bittorrent, decentralization, censorship-resistance, file-sharing, bitcoin, distributed-systems]
@@ -47,3 +47,5 @@ Peer-to-peer is the structural pattern beneath the entire cypherpunk-to-crypto a
 - [[crypto-anarchy|Crypto Anarchy]] - the political program decentralization serves
 - [[the-cybereconomy|The Cybereconomy]] - the broader economy built on the same architecture
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[satoshi-nakamoto|Satoshi Nakamoto]]

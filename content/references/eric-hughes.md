@@ -3,7 +3,7 @@ title: "Eric Hughes"
 volatility: cold
 category: reference
 created: 2026-07-16
-updated: 2026-08-06
+updated: 2026-11-23
 verified: 2026-07-16
 confidence: high
 tags: [eric-hughes, cypherpunk, cypherpunk-manifesto, privacy, cryptography, anonymity, crypto-anarchy]
@@ -14,7 +14,7 @@ short: "Cypherpunk and mathematician; author of 'A Cypherpunk's Manifesto' (1993
 
 # Eric Hughes
 
-> [[eric-hughes|Eric Hughes]] is a mathematician and cypherpunk — the author of *A Cypherpunk's Manifesto* (1993) and, with [[timothy-c-may|Timothy C. May]] and John Gilmore, a co-founder of the cypherpunks mailing list that gave the movement its name. His manifesto is the movement's compact statement of purpose.
+> [[eric-hughes|Eric Hughes]] is a mathematician and cypherpunk — the author of *A Cypherpunk's Manifesto* (1993) and, with [[timothy-c-may|Timothy C. May]] and [[john-gilmore|John Gilmore]], a co-founder of the cypherpunks mailing list that gave the movement its name. His manifesto is the movement's compact statement of purpose.
 
 ## A Cypherpunk's Manifesto
 
@@ -42,6 +42,7 @@ Hughes sits at the founding of the [[cypherpunk|cypherpunk]] thread alongside [[
 - [[privacy-and-cryptography|Privacy and Cryptography]] - the tradition his manifesto launches
 - [[censorship-resistance|Censorship Resistance]] - a property his selective-revelation definition underwrites
 - [[john-perry-barlow|John Perry Barlow]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

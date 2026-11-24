@@ -3,7 +3,7 @@ title: "The Cypherpunks Mailing List"
 volatility: cold
 category: reference
 created: 2026-05-29
-updated: 2026-08-05
+updated: 2026-11-23
 verified: 2026-06-26
 confidence: high
 tags: [cypherpunk, cypherpunks-mailing-list, tim-may, eric-hughes, hal-finney, adam-back, wei-dai, crypto-wars, digital-cash, remailers, proof-of-work, b-money, hashcash, history, primary-source]
@@ -14,7 +14,7 @@ short: "The forum, founded 1992, where anonymous remailers, digital cash, and cr
 
 # The Cypherpunks Mailing List
 
-> [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] was the forum — founded by [[eric-hughes|Eric Hughes]], [[timothy-c-may|Tim May]], and John Gilmore in 1992 — where the cypherpunk movement worked out its program in public: build privacy with deployed code rather than petition for it. What is cited here is a curated subset of roughly thirty posts — cypherpunks-list messages from 1992 to 1998, plus two 2008–2009 messages from the separate Metzdowd cryptography list — tracing one line from anonymous remailers and Chaumian digital cash, through the Clipper and key-escrow fights, to [[hashcash|Hashcash]], b-money, and the bridge to the cryptography mailing list where [[bitcoin-whitepaper|Bitcoin]] was announced.
+> [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] was the forum — founded by [[eric-hughes|Eric Hughes]], [[timothy-c-may|Tim May]], and [[john-gilmore|John Gilmore]] in 1992 — where the cypherpunk movement worked out its program in public: build privacy with deployed code rather than petition for it. What is cited here is a curated subset of roughly thirty posts — cypherpunks-list messages from 1992 to 1998, plus two 2008–2009 messages from the separate Metzdowd cryptography list — tracing one line from anonymous remailers and Chaumian digital cash, through the Clipper and key-escrow fights, to [[hashcash|Hashcash]], b-money, and the bridge to the cryptography mailing list where [[bitcoin-whitepaper|Bitcoin]] was announced.
 
 ## Text Status
 
@@ -70,6 +70,7 @@ The mailing list is the connective primary-source substrate beneath the wiki's c
 - [[nick-szabo|Nick Szabo]] - list participant whose later work bridges to Austrian monetary theory
 - [[satoshi-nakamoto|Satoshi Nakamoto]] - announced Bitcoin on the later Metzdowd cryptography list
 - [[digital-cash-history|Lessons from Digital-Cash History]] - Why pre-Bitcoin alternative monies failed and what Bitcoin's design escaped
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

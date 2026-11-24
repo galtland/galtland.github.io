@@ -3,7 +3,7 @@ title: "Nostr"
 volatility: warm
 category: concept
 created: 2026-05-30
-updated: 2026-08-06
+updated: 2026-11-23
 verified: 2026-06-26
 confidence: high
 tags: [nostr, decentralized-social, cypherpunk, public-key-cryptography, identity, relays, censorship-resistance, lightning, privacy, fiatjaf]
@@ -53,6 +53,7 @@ Because events are just signed data, one keypair also serves marketplaces (NIP-9
 - [[cypherpunk|Cypherpunk]] - the movement whose censorship-resistance goals Nostr advances
 - [[the-praxeology-of-privacy|The Praxeology of Privacy]] - ch. 17 is the source for this concept
 - [[censorship-resistance|Censorship Resistance]] - The property of a system that no gatekeeper can block — a payment no bank can freeze, a message no platform can delete
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 

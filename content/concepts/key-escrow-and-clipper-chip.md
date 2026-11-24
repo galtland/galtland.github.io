@@ -3,7 +3,7 @@ title: "Key Escrow and Clipper Chip"
 volatility: cold
 category: concept
 created: 2026-05-28
-updated: 2026-05-30
+updated: 2026-11-23
 verified: 2026-05-30
 tags: [libertarian, cypherpunk, key-escrow, clipper-chip, crypto-wars, surveillance, encryption, backdoors]
 aliases: [Clipper Chip, key escrow, escrowed encryption, Escrowed Encryption Standard, lawful access backdoors]
@@ -62,6 +62,7 @@ This article treats those later examples as echoes, not as identical copies. Cli
 - [[cypherpunk|Cypherpunk]] - movement context for resisting key escrow
 - [[privacy-and-cryptography|Privacy and Cryptography]] - broader topic map for strong encryption and privacy tools
 - [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] - the 1992-2009 forum where the Clipper and key-escrow fights were argued out in public
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

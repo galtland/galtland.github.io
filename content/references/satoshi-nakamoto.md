@@ -3,7 +3,7 @@ title: "Satoshi Nakamoto"
 volatility: cold
 category: reference
 created: 2026-05-27
-updated: 2026-08-06
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [satoshi-nakamoto, bitcoin, proof-of-work, digital-cash, cypherpunk, cryptography]
 aliases: [Satoshi, Nakamoto]
@@ -18,7 +18,7 @@ short: "Pseudonymous author of the 2008 Bitcoin whitepaper. The work is well-doc
 
 ## What Is Known Here
 
-The primary raw source for this entry is the whitepaper itself. It gives the author name "Satoshi Nakamoto", the email address used on the paper, and the title *Bitcoin: A Peer-to-Peer Electronic Cash System*. The curated cypherpunks-list subset adds one further public act: Satoshi's announcement, dated 8 January 2009, that the first Bitcoin software release (v0.1) was available — moving the design from paper to running code. Neither source provides a biography, nationality, institutional affiliation, or legal identity. For that reason, this article treats Satoshi primarily as an authorial handle attached to a public design and its first implementation.
+The primary raw source for this entry is the whitepaper itself. It gives the author name "Satoshi Nakamoto", the email address used on the paper, and the title *Bitcoin: A Peer-to-Peer Electronic Cash System*. The curated cypherpunks-list subset adds one further public act: Satoshi's announcement, dated 8 January 2009, that the first Bitcoin software release (v0.1) was available — moving the design from paper to running code. A third source, Satoshi's November 2008 replies on the Cryptography mailing list, shows the design being defended against its first critics. None of the three provides a biography, nationality, institutional affiliation, or legal identity. For that reason, this article treats Satoshi primarily as an authorial handle attached to a public design and its first implementation.
 
 The confidence level is medium because two kinds of claims are being kept separate. The paper's contents, design sections, and cited references are high-confidence primary-source facts. Claims about the person or group behind the pseudonym are low-confidence unless supported by independent primary material, which is not part of this entry's source base.
 
@@ -40,6 +40,24 @@ The whitepaper is a synthesis rather than an isolated invention. It cites [[wei-
 
 Satoshi's distinctive move is to combine the pieces into a live consensus process. Proof of work is not only a way to create costly tokens; it is the voting and ordering mechanism. Digital signatures are not enough without a public history, and a public history is not enough without a Sybil-resistant rule for choosing among histories. The longest proof-of-work chain supplies that rule.
 
+## On the Cryptography List, November 2008
+
+After announcing the paper on the Cryptography mailing list, Satoshi spent the first weeks of November 2008 answering objections there. The fourteen replies are the earliest record of the design being defended, and they add three things the whitepaper does not say.
+
+**How the work was done.** The code came before the paper: "I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper."
+
+**What problem it solves.** Pressed on how nodes can agree without a central authority, Satoshi named the classical problem directly: "The proof-of-work chain is a solution to the Byzantine Generals' Problem." (See [[byzantine-generals-and-double-spending|Byzantine generals and double spending]].) On scale, Satoshi did not expect every user to run a full node forever. Light verification would serve ordinary users, and node operation "would be left more and more to specialists with server farms of specialized hardware."
+
+**What it is for.** The list was technical, and its moderator stepped in during the thread to rule out "the politics of money". Satoshi's two political remarks are correspondingly brief. To a list member who objected that "You will not find a solution to political problems in cryptography", the answer was a bounded claim:
+
+> Yes, but we can win a major battle in the arms race and gain a new territory of freedom for several years.
+>
+> — [[satoshi-nakamoto|Satoshi Nakamoto]], Cryptography mailing list, 6 November 2008
+
+The claim is not that cryptography ends politics. It is that a design without a center changes the contest, and the next sentence gives the reason: "Governments are good at cutting off the heads of a centrally controlled networks like Napster, but pure P2P networks like Gnutella and Tor seem to be holding their own." This is the [[peer-to-peer|peer-to-peer]] lesson applied to money, stated with its own time limit, "for several years".
+
+The second remark came in reply to [[hal-finney|Hal Finney]], who had suggested that people might run nodes out of a sense that the system was socially valuable: "It's very attractive to the libertarian viewpoint if we can explain it properly. I'm better with code than with words though." The sentence is the nearest thing in these sources to a statement of Satoshi's politics, and in the same breath he doubts his own ability to put the case into words.
+
 ## Privacy and Its Boundaries
 
 Section 10 makes Satoshi's privacy model explicit. Bitcoin cannot use the traditional banking privacy model because all transactions must be publicly announced. It instead breaks the information flow by keeping public keys pseudonymous and recommends a new key pair for each transaction. This is not full anonymity. Multi-input transactions reveal linkage, and key-owner identification can reveal transaction clusters.
@@ -57,6 +75,8 @@ That limitation is important for [[privacy-and-cryptography|Privacy and Cryptogr
 - [[softwar|Softwar]] - later national-security interpretation of Bitcoin proof of work
 - [[privacy-and-cryptography|Privacy and Cryptography]] - topic map for Bitcoin's cryptographic context
 - [[cypherpunk|Cypherpunk]] - topic map for the cypherpunk thread that this article participates in
+- [[peer-to-peer|Peer-to-Peer]] - the centerless architecture Satoshi credited with "holding their own" against governments
+- [[self-hosting|Self-Hosting]] - who runs the nodes, a question Satoshi expected to resolve toward specialists
 
 - [[hal-finney|Hal Finney]] - first Bitcoin receiver and early correspondent with Satoshi
 - [[hashcash|Hashcash]] - Adam Back's proof-of-work cost-function: non-interactive, publicly verifiable tokens that impose a real computational cost, cited in the whitepaper
@@ -71,3 +91,4 @@ That limitation is important for [[privacy-and-cryptography|Privacy and Cryptogr
 
 - [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) - Satoshi's 2008 paper, including abstract, 12 numbered sections, and references
 - [Cypherpunks Mailing List (Curated Subset)](https://cypherpunks.venona.com/) - source for Satoshi's 8 January 2009 "Bitcoin v0.1 released" announcement
+- [Satoshi Nakamoto on the Cryptography Mailing List, November 2008](https://www.metzdowd.com/pipermail/cryptography/2008-November/thread.html) - the fourteen replies in the thread "Bitcoin P2P e-cash paper": scaling, the Byzantine Generals' Problem, "a new territory of freedom", and "the libertarian viewpoint"

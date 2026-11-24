@@ -3,7 +3,7 @@ title: "The Cybereconomy"
 volatility: warm
 category: concept
 created: 2026-06-09
-updated: 2026-11-17
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [cybereconomy, cybercash, cybermoney, digital-money, james-dale-davidson, william-rees-mogg, sovereign-individual, information-age, denationalized-money, cypherpunk]
 aliases: [cybereconomy, cybercash, cybermoney, the cybereconomy, digital cash]
@@ -55,6 +55,7 @@ Confidence is medium. The cybercash prediction was substantially vindicated by t
 - [[silk-road|Silk Road]]
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[flag-theory|Flag Theory]]
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "Jurisdictional Competition"
 volatility: warm
 category: concept
 created: 2026-06-09
-updated: 2026-11-17
+updated: 2026-11-23
 verified: 2026-06-09
 tags: [jurisdictional-competition, sovereignty-services, james-dale-davidson, william-rees-mogg, sovereign-individual, frederic-lane, nation-state, taxation, governments-as-firms]
 aliases: [jurisdictional competition, interjurisdictional competition, sovereignty services, governments as firms, citizens as customers, government controlled by its customers]
@@ -58,6 +58,7 @@ Confidence is low. The customer/exit dynamic is real and visible at the margins 
 - [[nassim-taleb|Nassim Nicholas Taleb]]
 - [[nordic-model-vs-austrian-economics|The Nordic Model vs Austrian Economics]] - mobile tax bases as a threat the Nordic model's own economists name
 - [[flag-theory|Flag Theory]] - the same competition practiced by individuals: spreading passport, residence, business and assets across countries
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 

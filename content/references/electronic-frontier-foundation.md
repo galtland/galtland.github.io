@@ -3,7 +3,7 @@ title: "Electronic Frontier Foundation"
 volatility: warm
 category: reference
 created: 2026-07-16
-updated: 2026-07-16
+updated: 2026-11-23
 verified: 2026-07-16
 confidence: high
 tags: [electronic-frontier-foundation, eff, digital-rights, crypto-wars, code-as-speech, clipper-chip, key-escrow, cypherpunk, civil-liberties]
@@ -18,7 +18,7 @@ short: "The digital-rights organization (founded 1990) that fought the Clipper C
 
 ## Founding and mission
 
-The EFF was founded in July 1990 by [[john-perry-barlow|John Perry Barlow]], the software entrepreneur Mitch Kapor, and John Gilmore, in response to what they saw as government overreach against early online communities. Its mission is the defence of free expression, privacy, and innovation online — pursued through litigation, policy advocacy, and technical projects. Where the cypherpunks' answer to threatened privacy was to *write code*, the EFF's was to fight for the legal space in which that code could be written, published, and used. (The EFF's founding details here are widely documented common knowledge, not drawn from the source this page cites.)
+The EFF was founded in July 1990 by [[john-perry-barlow|John Perry Barlow]], the software entrepreneur Mitch Kapor, and [[john-gilmore|John Gilmore]], in response to what they saw as government overreach against early online communities. Its mission is the defence of free expression, privacy, and innovation online — pursued through litigation, policy advocacy, and technical projects. Where the cypherpunks' answer to threatened privacy was to *write code*, the EFF's was to fight for the legal space in which that code could be written, published, and used. (The EFF's founding details here are widely documented common knowledge, not drawn from the source this page cites.)
 
 ## The Crypto Wars
 
@@ -39,6 +39,7 @@ The EFF sits at the intersection of the wiki's [[cypherpunk|cypherpunk]] and [[p
 - [[bernstein-v-united-states-1999|Bernstein v. United States]] - the case that won it
 - [[pgp-and-the-crypto-wars|PGP and the Crypto Wars]] - the fight over Clipper, key escrow, and export controls
 - [[cypherpunk|Cypherpunk]] - the movement whose technical program the EFF's legal work complemented
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

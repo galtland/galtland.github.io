@@ -1266,6 +1266,7 @@ Capital theory is the analytical hinge between Austrian microeconomics and the w
 - [[subjective-value-vs-the-labor-theory-of-value|The Subjective Theory of Value vs. the Labor Theory of Value]] - The clash between value as objective embodied labor (Marx) and value as the subjective, marginal importance imputed by acting individuals (Menger, Böhm-Bawerk, Mises).
 - [[austrian-economics-vs-keynesianism|Austrian Economics vs Keynesianism]] - Why Hayek and Rothbard hold that the Keynesian cure is the Austrian disease — and why reasoning in aggregates can't see it.
 - [[austrian-economics-vs-the-chicago-school|Austrian Economics vs. the Chicago School]] - Two free-market schools, one fault line: Friedman's rule-bound managed money against Mises and Rothbard's claim that managing money at all is the disease
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -1479,6 +1480,9 @@ Censorship resistance is a matter of *cost*, not an absolute, and its limits are
 - [[silk-road|Silk Road]]
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -2385,6 +2389,7 @@ The confidence level is medium because the article describes May's thesis accura
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[martin-hellman|Martin Hellman]]
 - [[free-software|Free Software]]
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 
@@ -3580,6 +3585,7 @@ Financial surveillance is where the wiki's [[privacy-and-cryptography|privacy]] 
 - [[political-means-and-economic-means|Political Means and Economic Means]] - control through the gatekeeper as the political means applied to money
 - [[privacy-and-cryptography|Privacy and Cryptography]] - the hub this regime is the adversary of
 - [[flag-theory|Flag Theory]] - automatic tax-information exchange, which industry writers say ended the opaque perpetual traveler
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ---
 
@@ -3692,6 +3698,8 @@ Cyberspace still has a physical floor. [[julian-assange|Assange]] notes that the
 - [[agorism-and-counter-economics|Agorism and Counter-Economics]] - exit by routing around the state where one stands
 - [[financial-surveillance|Financial Surveillance]] - the information-sharing regime said to have ended the opaque PT
 - [[libertarianism|Libertarianism]] - topic map for the exit strategies this article belongs to
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -4004,6 +4012,7 @@ Free software sits beneath the wiki's [[cypherpunk|cypherpunk]] and [[peer-to-pe
 - [[censorship-resistance|Censorship Resistance]] - the property open, auditable code underwrites
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]] - the architecture that pairs with open code
 - [[crypto-anarchy|Crypto Anarchy]] - the political program open tools serve
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ---
 
@@ -5344,6 +5353,7 @@ Confidence is low. The customer/exit dynamic is real and visible at the margins 
 - [[nassim-taleb|Nassim Nicholas Taleb]]
 - [[nordic-model-vs-austrian-economics|The Nordic Model vs Austrian Economics]] - mobile tax bases as a threat the Nordic model's own economists name
 - [[flag-theory|Flag Theory]] - the same competition practiced by individuals: spreading passport, residence, business and assets across countries
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -5405,6 +5415,7 @@ This article treats those later examples as echoes, not as identical copies. Cli
 - [[cypherpunk|Cypherpunk]] - movement context for resisting key escrow
 - [[privacy-and-cryptography|Privacy and Cryptography]] - broader topic map for strong encryption and privacy tools
 - [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] - the 1992-2009 forum where the Clipper and key-escrow fights were argued out in public
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -6136,6 +6147,7 @@ Confidence is low. Megapolitics is a sweeping single-source theory of all of his
 - [[2026-07-02-bitcoin-frees-the-individual-not-the-collective|Bitcoin Frees the Individual, Not the Collective]] - A response to Soleimani's Mises Wire critique: Bitcoin does not dismantle any state and never could, but it delivers real if bounded freedom to the individual who self-custodies
 - [[seasteading-and-network-states|Seasteading and Network States]] - Two proposals for building new polities that compete with the nation-state: floating ocean settlements (seasteading) and internet communities that crowdfund territory and seek recognition (network states).
 - [[flag-theory|Flag Theory]]
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -6515,6 +6527,7 @@ Left in place, the ceiling sets off the cumulative dynamic the [[price-controls|
 - [[intervention-taxonomy|Rothbard's Taxonomy of Intervention]] - Rothbard's three-way classification of coercive intervention in Power and Market
 - [[government-provision-and-the-conservation-appeal|Government Provision and the Conservation Appeal]] - Where the state both supplies a utility good and runs save-water or save-energy campaigns, the conservation appeal is the symptom of a compulsory monopoly that prices its output below market-clearing
 - [[price-controls|Price Controls]] - Concept page: legal price maxima or minima override the clearing price — ceilings produce shortages, floors produce surpluses, and a consistent policy of control collapses into central planning.
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -7064,6 +7077,7 @@ The natural-rights defense is itself the terminus of a long classical lineage, n
 - [[delimitation-and-the-origin-of-property|Delimitation and the Origin of Property]] - a rival derivation of the property leg, grounded in objective boundaries rather than first use
 - [[factual-potential-of-harm|The Factual Potential of Harm]] - an objective measure for the defensive force the principle permits
 - [[private-security-and-insurance|Private Security and Insurance]] - the right to hire a defender, and the limits on what a hired agent may do
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -7371,6 +7385,7 @@ Because events are just signed data, one keypair also serves marketplaces (NIP-9
 - [[cypherpunk|Cypherpunk]] - the movement whose censorship-resistance goals Nostr advances
 - [[the-praxeology-of-privacy|The Praxeology of Privacy]] - ch. 17 is the source for this concept
 - [[censorship-resistance|Censorship Resistance]] - The property of a system that no gatekeeper can block — a payment no bank can freeze, a message no platform can delete
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 
@@ -7692,6 +7707,7 @@ The conquest thesis is a strong causal claim, and it is not the only story. Soci
 - [[2026-06-07-somalia-2006-intervention-blowback|Somalia's 2006 Intervention: Analysis]] - newsroom thesis applying the conquest/racket frame
 - [[taxation|Taxation]]
 - [[flag-theory|Flag Theory]] - the modern answer to the immobile peasant: hold the legal pieces of life in several states
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -7938,6 +7954,8 @@ Peer-to-peer is the structural pattern beneath the entire cypherpunk-to-crypto a
 - [[crypto-anarchy|Crypto Anarchy]] - the political program decentralization serves
 - [[the-cybereconomy|The Cybereconomy]] - the broader economy built on the same architecture
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[satoshi-nakamoto|Satoshi Nakamoto]]
 
 ---
 
@@ -9586,6 +9604,87 @@ Rothbard closes on the gap between a control's announced aim and its result. A m
 
 ---
 
+## Rothbard on Renting and Owning
+URL: /concepts/rothbard-on-renting-and-owning
+Category: concept
+
+# Rothbard on Renting and Owning
+
+> [[murray-n-rothbard|Murray Rothbard]] treats renting and owning as two ways of acquiring the same thing: the services a durable good yields over time. The economics, in [[man-economy-and-state|Man, Economy, and State]], shows why neither is the better deal in itself, since the market prices the whole good at the present value of its rents. The law, in [[the-ethics-of-liberty|The Ethics of Liberty]], shows what differs: the owner holds the title and the tenant holds only what the owner has contracted away. The two halves together give a compact libertarian answer to what a person owns when they rent.
+
+## A Good Is a Bundle of Services
+
+A durable good, such as a house or a piano, is not used up in one act. It can therefore be sold in two ways, which Rothbard defines in his chapter on consumer prices:
+
+> In the present discussion, a good can be sold either as a complete physical unit—a house, a television set, etc.—or in service units over a period of time. This sale of service units of a durable good is called renting or renting out or hiring out the good. The price of the service unit is called the rent.
+>
+> — [[murray-n-rothbard|Murray Rothbard]], [[man-economy-and-state|Man, Economy, and State]]
+
+The analysis starts from the service and not from the object: "Since the good itself is only a bundle of expected service units, it is proper to base our analysis on the service unit." The buyer of a house buys all of its future years of shelter at once; the tenant buys one year.
+
+## The Price of the Whole
+
+From that starting point the relation between rent and purchase price is fixed. Rothbard calls the price of the good as a whole its *capital value*, and states the rule: "The market price of the good as a whole is equal to the present value of the sum of its expected (future) rental incomes or rental prices."
+
+If a house sold for less than its expected rents were worth, buyers would rush to buy and let it out, and owners would refuse to sell; if it sold for more, it would be cheaper to rent, and owners would hurry to sell. The gap closes from both sides. Rothbard describes this as arbitrage, "in the same sense as the establishment of one price for a good on the market."
+
+The sum is discounted, because a service received later is worth less now than the same service received today:
+
+> In actuality, time preference exists, and the present value of the future rentals is always less by a certain discount than the sum of these rentals.
+>
+> — [[murray-n-rothbard|Murray Rothbard]], [[man-economy-and-state|Man, Economy, and State]]
+
+Without [[time-preference-and-interest|time preference]], he notes, a very durable good "would have an almost infinitely high selling price." And because the rents in question are future rents, capital value is a forecast. Those who guess future rents better than their fellows gain, and "the poorer forecasters lose".
+
+## When to Rent and When to Buy
+
+For the person who does not have the good, Rothbard lists three courses and gives no rule that favors any of them:
+
+> Similarly, the nonpossessors of a good at any given time will choose between (a) not buying it and reserving their money, (b) buying it outright, and (c) renting it. They will choose the course highest on their value scales, which depends partially on their demand for money and on their estimate of which type of purchase will be cheaper.
+>
+> — [[murray-n-rothbard|Murray Rothbard]], [[man-economy-and-state|Man, Economy, and State]]
+
+Two things decide: how much the person wants to keep in cash (see [[cash-holding-and-the-demand-for-money|cash holding and the demand for money]]), and which market looks cheaper given their own estimate of future rents. Owning is not a superior state and renting is not money thrown away. Each is a purchase of services, and the market tends to price them so that neither is a bargain.
+
+The line between them is also one of degree. "Here it must be pointed out that in some cases the renting contract itself takes on the characteristics of a capital contract and the estimating of future return. Such is the case of a long-term renting contract." A thirty-year lease at a fixed price is priced like a purchase, by estimating thirty years of rents in advance.
+
+## What the Tenant Holds
+
+The economics says nothing about control. For that Rothbard's legal theory applies. In his [[title-transfer-theory-of-contract|title-transfer theory of contract]], an agreement is enforceable only as a transfer of title to property: "a contract should only be enforceable when the failure to fulfill it is an implicit theft of property." Read that way, a rental is such a transfer: the owner conveys the use of the good for a term, on stated conditions, in exchange for the rent, and keeps everything not conveyed.
+
+Rothbard uses the rental contract to dissolve the idea of rights that float free of property. A person's freedom of speech exists only somewhere:
+
+> In short, he has this right only either on his own property or on the property of someone who has agreed, as a gift or in a rental contract, to allow him on the premises.
+>
+> — [[murray-n-rothbard|Murray Rothbard]], [[the-ethics-of-liberty|The Ethics of Liberty]]
+
+"In short, a person does not have a “right to freedom of speech”; what he does have is the right to hire a hall and address the people who enter the premises." The tenant's rights are real, but they are derived. They come from the owner's property and reach as far as the contract says. Rothbard's handling of the man who falsely shouts "Fire" in a theater turns on this: if he is a patron, "he is violating the terms of his being there", and no limit on free speech is needed to explain what he did wrong.
+
+The same reasoning underlies the libertarian position on [[forced-integration|freedom of association]] and on [[nonaggression-and-property-rights|property rights]] generally: every question of what one may do is a question of whose property one is on and on what terms.
+
+## Applying It
+
+Rothbard's examples are houses, halls and theaters, but the analysis is general to any durable good sold by the unit of service, which now includes rented computing and storage. On his terms a tenant owns the services the contract has transferred and whatever they brought with them; the owner keeps the good itself and every service not contracted away, and sets the terms on which more is offered. While the contract runs it binds both sides. The economics adds that renting is no worse a purchase than buying. What the tenant gives up is not value but control over everything the contract does not cover, including whether it is renewed. This is why arguments for [[self-custody|self-custody]] and [[self-hosting|self-hosting]] are arguments about control, and cannot be settled by comparing prices.
+
+## See Also
+
+- [[title-transfer-theory-of-contract|The Title-Transfer Theory of Contract]] - the theory that makes a rental a transfer of limited title
+- [[man-economy-and-state|Man, Economy, and State]] - the treatise whose fourth chapter prices durable goods and their services
+- [[the-ethics-of-liberty|The Ethics of Liberty]] - "human rights" as property rights, and the right to hire a hall
+- [[time-preference-and-interest|Time Preference and Interest]] - why future rents are discounted
+- [[capital|Capital]] - capital value and the pricing of durable goods
+- [[nonaggression-and-property-rights|Nonaggression and Property Rights]] - the property framework the tenant's rights derive from
+- [[mises-on-rent-ceilings|Mises on Rent Ceilings]] - what happens when the rental price is fixed by law
+- [[self-hosting|Self-Hosting]] - control over rented and owned infrastructure
+- [[austrian-economics|Austrian Economics]] - topic map for the price theory this article belongs to
+
+## Sources
+
+- [Man, Economy, and State: A Treatise on Economics (Full Text Aggregate)](https://cdn.mises.org/Man%2C%20Economy%2C%20and%20State%2C%20with%20Power%20and%20Market.epub) - chapter 4, section 7, "The Prices of Durable Goods and Their Services"
+- [The Ethics of Liberty (Full Text Aggregate)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - chapter 15 on free speech as a property right; chapter 19 on enforceable contracts
+
+---
+
 ## Rothbard on War and the State
 URL: /concepts/rothbard-on-war-and-the-state
 Category: concept
@@ -10024,6 +10123,7 @@ In the texts themselves, both are put forward as programs to be built rather tha
 - [[farewell-to-westphalia|Farewell to Westphalia]] - Hope & Ludlow's 2025 book: the nation-state is a 380-year-old governance technology; blockchain communities — voluntary, exit-based, borderless — are the successor under construction.
 - [[secession|Secession]]
 - [[flag-theory|Flag Theory]] - exit through existing jurisdictions instead of founding new ones
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -10074,6 +10174,7 @@ Secession is the political-institutional face of the wiki's recurring theme that
 - [[the-sovereign-individual|The Sovereign Individual]] - individual jurisdictional arbitrage as one-person secession
 - [[market-anarchism-and-private-law|Market Anarchism and Private Law]] - where the secession regress ends: voluntary association all the way down
 - [[minarchism|Minarchism]] - the rival answer to how liberty is institutionally secured
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -10120,6 +10221,7 @@ The custody gap is the strongest empirical point in the critique of crypto's pol
 - [[seasteading-and-network-states|Seasteading and Network States]] - Two proposals for building new polities that compete with the nation-state: floating ocean settlements (seasteading) and internet communities that crowdfund territory and seek recognition (network states).
 - [[financial-surveillance|Financial Surveillance]]
 - [[flag-theory|Flag Theory]] - self-custodied bitcoin as the asset flag no single government can freeze
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 
@@ -10127,6 +10229,96 @@ The custody gap is the strongest empirical point in the critique of crypto's pol
 - [Bitcoin Is Not Freedom: The Delusion of Digital Escape](https://mises.org/mises-wire/bitcoin-not-freedom-delusion-digital-escape) - Soleimani on custodial capture, KYC exchanges, and BlackRock/Fidelity ETFs — the custody gap between Bitcoin's promise and most users' practice
 - [The Bitcoin Standard (Full Text Aggregate)](https://archive.org/details/the-bitcoin-standard-the-decentralized-alternative-to-central-banking_202205) - Ammous on Bitcoin as a self-sovereign bearer asset and the significance of holding one's own coins
 - [The Praxeology of Privacy (Full Text)](https://towardsliberty.com/pop) - Hillebrand on key management and non-custodial holding as the practical basis of self-sovereignty
+
+---
+
+## Self-Hosting
+URL: /concepts/self-hosting
+Category: concept
+
+# Self-Hosting
+
+> Self-hosting means running the services a person or group depends on, on machines and software they control, instead of using a centralized platform. For the cypherpunks it follows from a claim about architecture: whoever operates the infrastructure can be made to censor, surveil or cut off its users, so control over one's own communications requires operating one's own infrastructure. The claim's weak point is economic, and the cypherpunks have argued about it among themselves: centralized services are cheaper and easier, and most people choose them.
+
+## Architecture Is Politics
+
+The fullest discussion in this wiki's sources is the 2012 conversation published as [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]. Andy Müller-Maguhn, a long-time member of Germany's Chaos Computer Club, lists decentralization among the things the public has to hold for itself: "the architectural dimension of decentralized systems is a core thing that also needs to be put in the hands of the people, because now we have this centralized cloud computing." [[julian-assange|Julian Assange]] states what centralization means in practice:
+
+> We have Facebook completely centralized. Twitter completely centralized. Google completely centralized. All in the United States; all controllable by whoever controls coercive force.
+>
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+His example is his own: after WikiLeaks published the diplomatic cables, "Amazon dropped our site from its servers." Müller-Maguhn adds that cloud computing moves data "into US jurisdictions, just like the payment companies", so that a choice made for cost becomes a choice of ruler. A hosted service is a [[trusted-third-parties-as-security-holes|trusted third party]] in [[nick-szabo|Nick Szabo]]'s sense, and its location is a fact about [[jurisdictional-competition|jurisdiction]].
+
+His conclusion is the self-hosting position in one sentence:
+
+> And we need to know what our role is here — our role is to keep decentralized, have our own infrastructure, not rely on cloud computing and other bullshit, but have our own thing.
+>
+> — Andy Müller-Maguhn, in [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+Jérémie Zimmermann, of the French advocacy group La Quadrature du Net, gives the list of means: "decentralized services, everybody hosting their own data, encrypted data, everybody trusting providers close to them that help them with encrypted data services, and so on." He ties it to [[free-software|free software]], which he calls one of the bases of a free online society, "in order to have the potential to always control the machine and not let the machine control you." His version does not require everyone to run everything. It allows for a provider, so long as the provider is close, chosen, and unable to read what it stores.
+
+## Assange's Objection: The Centralized Version Wins
+
+Assange agrees about the danger and doubts the remedy. Centralization, he argues, is not imposed; it is cheaper. Servers cluster because "piling up servers in the one location is cheaper than spreading them out", and "In economic competition, the centralized version wins out." He then puts the objection in a conditional form:
+
+> If it’s a fact that it’s easier to use Twitter than start your own Twitter; if it’s a fact that it’s easier to use Facebook than DIASPORA, or some alternative; if it’s a fact that cloud computing is cheaper, then these techniques and services will dominate.
+>
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+From which he concludes that exhortation is useless: "It’s not a matter of saying that we should start our own local services, because these local services simply will not be competitive, and they will only ever be used by a small minority of people." What is needed is "something better than saying that we should have a poor-man’s version of Facebook and expect people to use it."
+
+The objection is an empirical premise about cost and ease, and the conclusion holds only as long as the premise does. That makes self-hosting's prospects depend on tooling. Anything that lowers the skill and effort needed to run a service moves the balance, and nothing in Assange's argument says the balance is fixed.
+
+## Deploying, Not Only Writing
+
+The older cypherpunk texts already treated operation as part of the program. [[eric-hughes|Eric Hughes]] is remembered for "Cypherpunks write code", but the same manifesto says that privacy "must be part of a social contract" and that code is not enough by itself:
+
+> People must come and together deploy these systems for the common good.
+>
+> — [[eric-hughes|Eric Hughes]], “A Cypherpunk's Manifesto”
+
+The cypherpunks' own infrastructure fit the description. Their mailing list ran on a machine owned by [[john-gilmore|John Gilmore]], and the [[anonymous-remailers|anonymous remailers]] and later the [[tor|Tor]] network exist only because volunteers run the servers.
+
+## Money as Infrastructure
+
+Müller-Maguhn extends the argument from publishing to payment. So that projects such as WikiLeaks can be supported "without relying on a central infrastructure which all goes through one jurisdiction", he says, "we need our own money". He gives the general form:
+
+> So the architecture of the technology is becoming a key issue because it affects all the other areas, and that’s what we need to actually rethink, meaning that if we want a decentralized economic way of handling our payments, we need to take the infrastructure in our hands.
+>
+> — Andy Müller-Maguhn, in [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+[[bitcoin|Bitcoin]] is that infrastructure, and it shows the same tension Assange describes. Answering a scaling objection in November 2008, [[satoshi-nakamoto|Satoshi Nakamoto]] expected most users to stop running nodes as the network grew: "At first, most users would run network nodes, but as the network grows beyond a certain point, it would be left more and more to specialists with server farms of specialized hardware." Verification by ordinary users would rest on a lighter method the whitepaper describes. The designer of the most successful self-run monetary network assumed, as Assange did, that operation tends to concentrate. [[self-custody|Self-custody]] of keys and the running of one's own node are the two places where a user can decline that concentration.
+
+## Limits
+
+- **Most people will not do it.** This is Assange's point. A practice confined to "a small minority" protects that minority and leaves the platforms in control of everyone else.
+- **A self-hosted server still stands somewhere.** In his introduction to the same book Assange notes that the internet's foundations are cables, satellites and "computer servers housed in buildings in cities from New York to Nairobi", and that the state learned "to leverage its control of physical space". Hosting one's own service changes who the operator is. It does not remove the machine from a territory, and a machine rented from a hosting company is still that company's machine (see [[rothbard-on-renting-and-owning|Rothbard on renting and owning]]).
+- **Skill is a barrier and a risk.** A badly run server is less secure than a well run platform. Zimmermann himself grants that "the power of the state and the power of some companies may always exceed the power of the geeks we are".
+- **Decentralization is not a guarantee.** Müller-Maguhn calls the early faith that the net simply routes around censorship "a kind of wishful thinking". Satoshi's 2008 comparison is more careful: governments are good at shutting down centrally controlled networks, "but pure P2P networks like Gnutella and Tor seem to be holding their own."
+
+## See Also
+
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 discussion in which the debate takes place
+- [[peer-to-peer|Peer-to-Peer]] - networks with no central operator to enjoin
+- [[trusted-third-parties-as-security-holes|Trusted Third Parties as Security Holes]] - why a hosting platform is a point of control
+- [[censorship-resistance|Censorship Resistance]] - the property self-hosting is meant to secure
+- [[self-custody|Self-Custody]] - the same principle applied to keys and money
+- [[free-software|Free Software]] - software the operator can inspect and change
+- [[nostr|Nostr]] - a protocol built so that anyone can run a relay
+- [[tor|Tor]] - an anonymity network that exists because volunteers run its relays
+- [[flag-theory|Flag Theory]] - a server's hosting country treated as a flag
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - what a tenant does and does not own
+- [[cypherpunk|Cypherpunk]] - topic map for the movement this debate belongs to
+- [[satoshi-nakamoto|Satoshi Nakamoto]]
+- [[the-sovereign-individual|The Sovereign Individual]]
+
+## Sources
+
+- [Cypherpunks: Freedom and the Future of the Internet (Full Text Aggregate)](https://archive.org/details/CypherpunksFreedomAndTheFutureOfTheInternet_201708) - the exchange between Assange, Müller-Maguhn and Zimmermann on cloud computing and local services; the introduction on the internet's physical foundations
+- [A Cypherpunk's Manifesto](https://www.activism.net/cypherpunk/manifesto.html) - Hughes on deploying systems as a social contract
+- [Satoshi Nakamoto on the Cryptography Mailing List, November 2008](https://www.metzdowd.com/pipermail/cryptography/2008-November/thread.html) - node operation passing to specialists; centrally controlled versus pure P2P networks
+- [The Cyphernomicon (Full Text)](https://nakamotoinstitute.org/library/cyphernomicon/) - the cypherpunks list hosted on John Gilmore's machine
 
 ---
 
@@ -11133,6 +11325,7 @@ Taxation is where the wiki's [[state-power-and-intervention|theory of the state]
 - [[inflation|Inflation]]
 - [[2026-07-31-is-mileis-government-libertarian|Is Milei's Government Libertarian?]]
 - [[nordic-model-vs-austrian-economics|The Nordic Model vs Austrian Economics]] - the tax wedge, the fiscal illusion and the coercion objection as they bear on the Nordic welfare state
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ---
 
@@ -11183,6 +11376,7 @@ Confidence is medium. The cybercash prediction was substantially vindicated by t
 - [[silk-road|Silk Road]]
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[flag-theory|Flag Theory]]
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable and taxable
 
 ## Sources
 
@@ -11376,6 +11570,7 @@ Time preference is the hinge between capital theory and the business cycle. If t
 - [[the-general-theory|The General Theory of Employment, Interest and Money]] - Keynes's 1936 General Theory: effective demand, the multiplier, liquidity preference, and the case for managing aggregate demand — the foundational Keynesian text and the Austrian critique's target.
 - [[austrian-economics-vs-the-chicago-school|Austrian Economics vs the Chicago School]] - Two free-market schools, one fault line: Friedman's rule-bound managed money against Mises and Rothbard's claim that managing money at all is the disease
 - [[subjective-value-vs-the-labor-theory-of-value|The Subjective Theory of Value vs. the Labor Theory of Value]] - The clash between value as objective embodied labor (Marx) and value as the subjective, marginal importance imputed by acting individuals (Menger, Böhm-Bawerk, Mises).
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -11460,6 +11655,7 @@ The theory is deceptively consequential. It reshapes contract law around a singl
 - [[cognitive-adequacy-and-tutela|Cognitive Adequacy and Tutela]] - the prior question of whether the consent transferring title was competent to the act
 - [[delimitation-and-the-origin-of-property|Delimitation and the Origin of Property]] - what makes a thing an individuated unit before any title to it can move
 - [[os-fundamentos-objetivos-da-justica|Os Fundamentos Objetivos da Justiça]] - a parallel contract theory built on the continuity of consent, voiding enslavement clauses by another route
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -11510,6 +11706,8 @@ This is [[crypto-anarchy|Crypto Anarchy]] compiled into routing, and it is why T
 - [[crypto-wars-2|Crypto Wars 2]] - the chokepoint conflict in which Tor is the tool the usual pressure points cannot easily reach
 - [[jurisdictional-competition|Jurisdictional Competition]] - inter-jurisdictional arbitrage, which a Tor circuit performs at the level of individual relays
 - [[tor-the-second-generation-onion-router|Tor: The Second-Generation Onion Router]] - the 2004 design paper and full technical walkthrough
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 
@@ -11762,10 +11960,102 @@ The confidence level is medium because the article applies Szabo's single essay 
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[whitfield-diffie|Whitfield Diffie]]
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 
 - [Trusted Third Parties Are Security Holes](https://nakamotoinstitute.org/library/trusted-third-parties/) - Szabo's 2001 argument for TTP minimization, with certificate authority, DNS, trust terminology, and protocol-design examples
+
+---
+
+## The Tyranny of Place
+URL: /concepts/tyranny-of-place
+Category: concept
+
+# The Tyranny of Place
+
+> "The tyranny of place" is the phrase [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]] use for the immobility of people and their assets through nearly all of recorded history. Their argument is that immobility is what made populations governable: power is always exercised somewhere, and whoever cannot leave that somewhere can be ruled and taxed there. The argument has an older root in [[franz-oppenheimer|Franz Oppenheimer]]'s account of the peasant, and the book ends it with a forecast: information technology lets wealth leave without moving, so the tyranny of place ends.
+
+## Immobility as the Normal Condition
+
+The authors treat the settled, local life as the rule since agriculture began, and movement as the exception:
+
+> From the advent of farming until recent generations, life was characterized by its immobility.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+"For the whole of history until now, economies have been tethered to a local geographic area." Travellers such as Marco Polo are remembered because they were so rare, and even the poor resisted leaving: the book cites seventeenth-century London prisoners who revolted against being shipped to Virginia and Paris riots in 1720 to free convicts bound for Louisiana. Markets were narrow, skills scarce and capital out of reach, so that "small farmers in much of the world were trapped in poverty."
+
+In their account of agricultural society the same condition is a legal status as well as an economic one. Most premodern farming societies were feudal in form, with the mass of peasants tied to the land and holding it by tenure, not as owners.
+
+## The Peasant Bound to the Soil
+
+Oppenheimer had made the point ninety years earlier, in explaining why scattered farmers neither attack their neighbours nor defend themselves well against those who attack them:
+
+> The peasant is always lacking in mobility. He is as attached to the ground as the plants he cultivates.
+>
+> — [[franz-oppenheimer|Franz Oppenheimer]], [[oppenheimer-the-state|The State]]
+
+The tie comes before any law imposes it. In Oppenheimer's words, working the field makes the peasant "bound to the soil" (*glebæ adscriptus*), "even though, in the absence of law, he has freedom of movement." To leave is to abandon the field and break off its cultivation, which is what makes the peasant easy to conquer and to hold: this is the starting point of [[oppenheimer-on-conquest|Oppenheimer's conquest theory]] and of the distinction between the [[political-means-and-economic-means|political and the economic means]].
+
+## Stationary Targets
+
+*The Sovereign Individual* carries the logic forward from the field to the factory. Industrial production depended on natural resources and so was "tied to the sites where the resources were located":
+
+> A steel mill, a mine, or a port could be moved only at staggering expense, or not at all.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+Such facilities, the authors conclude, were stationary targets "that could easily be taxed", and property, corporate and severance taxes "grew sharply over this century." Large-scale employment then made the wage itself a fixed target, since it could be taxed at the source. In the vocabulary of [[megapolitics|megapolitics]], the industrial state's fiscal reach followed from the immobility of what it taxed. This is the book's explanation of modern [[taxation|taxation]], and it is a claim about incidence: the burden settles on whatever cannot leave.
+
+## Why Power Is Local
+
+The authors generalize the point into a claim about politics as such. "To a greater extent than is commonly realized, the immobility of people and their assets has informed the way we see the world." Power advantages arise from local facts: "All topographical features that serve as barriers or facilitators to the exercise of power are local." A monopoly on violence therefore begins in one place and weakens with distance, and the book draws the corollary in one line: "That is why there has never been a world government." Even the early metaphor for the internet, a "superhighway", betrayed the habit of thinking of everything as a route between places.
+
+## The Medieval Town as Precedent
+
+Immobility was never total, and the book's chosen precedent for escape is the chartered town of the Middle Ages:
+
+> Consider, for example, the growth of medieval towns that served as safe havens for serfs escaping feudal subjugation. Their role may prove analogous to the role of new jurisdictions in accommodating the coming exit from nation-states.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+The towns' acceptance of runaways "defied the prevailing conventions of feudal law and episcopal authority", yet it worked, "contributing importantly to weakening the grip of feudalism." The authors quote the medieval historian Fritz Rörig on the rule that a lord's serf became "a free burgher of the town after a year and a day." Their general statement of the principle is that exit, "or “voting with your feet,” is always an option when dated products, organizations, or even governments lose their appeal". The serf did not overthrow his lord. He moved a short distance to a place where the lord's claim was not enforced.
+
+## The Forecast: Transcending Locality
+
+The book's central prediction is that microtechnology dissolves the constraint for the first time. Income earned from information is not tied to a site, and assets held in digital form have no location that an army can surround. The consequence is drawn for governments:
+
+> Because information technology transcends the tyranny of place, it will automatically expose jurisdictions everywhere to de facto global competition on the basis of quality and price.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+This is the premise behind [[jurisdictional-competition|jurisdictional competition]] and [[the-cybereconomy|the cybereconomy]]: once the taxed can leave, the taxer has to compete. [[flag-theory|Flag theory]] is the same idea turned into a personal practice, and [[seasteading-and-network-states|seasteading and network states]] are attempts to build the new towns.
+
+## Limits
+
+- **The forecast is a prediction, not a finding.** The historical claim (immobile wealth was easy to tax) is widely shared; the claim that information technology ends the condition is the book's own, and nation-states have not withdrawn on the schedule it gave.
+- **Most people still do not move.** The book expects the escape to be unequal: "the information poor will either be tied by geography or will find little benefit from moving." Place stops binding the few before it stops binding the many, if it ever does.
+- **Bodies and machines remain somewhere.** A person who earns in cyberspace still lives under some government, and the servers and cables that carry the earnings stand on some government's ground. The flag-theory literature draws the conclusion that what protects is the ability to leave, which has to be kept open in advance.
+- **States respond.** Exit changes the bargain between ruler and ruled (see [[citizenship-and-state-bargaining|citizenship and state bargaining]]); it does not end the contest.
+
+## See Also
+
+- [[the-sovereign-individual|The Sovereign Individual]] - the book that names the tyranny of place and forecasts its end
+- [[megapolitics|Megapolitics]] - the theory of violence and its costs within which immobility matters
+- [[oppenheimer-on-conquest|Oppenheimer on Conquest]] - the immobile peasant as the state's first subject
+- [[jurisdictional-competition|Jurisdictional Competition]] - what governments face once the taxed can leave
+- [[flag-theory|Flag Theory]] - the individual practice of never being tied to one place
+- [[the-cybereconomy|The Cybereconomy]] - the location-independent economy the forecast depends on
+- [[seasteading-and-network-states|Seasteading and Network States]] - new jurisdictions in the role the book assigns to medieval towns
+- [[taxation|Taxation]] - the burden that falls on what cannot move
+- [[secession|Secession]] - exit by a territory instead of by a person
+- [[libertarianism|Libertarianism]] - topic map for the exit strategies this article belongs to
+
+## Sources
+
+- [The Sovereign Individual (Full Text Aggregate)](https://archive.org/details/the-sovereign-individual-james-dale-davidson-william-rees-mogg) - chapters 3, 6, 7, 8 and 9: tied peasants, stationary industrial targets, "The Tyranny of Place", medieval towns, and competition between jurisdictions
+- [The State (Oppenheimer)](https://www.gutenberg.org/ebooks/51544) - chapter II: the peasant "bound to the soil"
 
 ---
 
@@ -13171,6 +13461,7 @@ Bernstein did not make all regulation of software unconstitutional, and because 
 - [[cypherpunk|Cypherpunk]] - movement context for publishing cryptographic code
 - [[privacy-and-cryptography|Privacy and Cryptography]] - broader topic map for strong encryption and privacy tools
 - [[electronic-frontier-foundation|Electronic Frontier Foundation]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -13987,13 +14278,76 @@ CryptoNote also belongs between Chaum and Zerocash in the privacy-money lineage.
 
 ---
 
+## Cypherpunks: Freedom and the Future of the Internet
+URL: /references/cypherpunks-freedom-and-the-future-of-the-internet
+Category: reference
+
+# Cypherpunks: Freedom and the Future of the Internet
+
+> [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] is a 2012 book (OR Books) by [[julian-assange|Julian Assange]] with Jacob Appelbaum, Andy Müller-Maguhn and Jérémie Zimmermann. Most of it is the edited record of one conversation among the four; Assange's introduction, "A Call to Cryptographic Arms", supplies the thesis. It is a second-generation [[cypherpunk|cypherpunk]] text, written after the optimism of the 1990s had met the surveillance state, and it describes itself in its opening lines: "This book is not a manifesto. There is not time for that. This book is a warning."
+
+## The Participants
+
+The discussion took place on 20 March 2012, in Assange's words "while under house arrest in the United Kingdom awaiting extradition". Because it is a conversation, each statement belongs to one speaker, and the four do not always agree:
+
+- **Julian Assange**, editor in chief of WikiLeaks and an early contributor to the [[cypherpunks-mailing-list|cypherpunks mailing list]].
+- **Jacob Appelbaum**, a developer, "an advocate and a researcher for the Tor Project", and a member of the Berlin Chaos Computer Club.
+- **Andy Müller-Maguhn**, a long-time member and former spokesman of the Chaos Computer Club, a co-founder of European Digital Rights, and from 2000 to 2003 the elected European director of ICANN.
+- **Jérémie Zimmermann**, co-founder and spokesperson of the French citizen advocacy group La Quadrature du Net.
+
+## A Call to Cryptographic Arms
+
+The introduction answers [[john-perry-barlow|Barlow]]'s 1996 declaration of cyberspace's independence without naming it. The internet "longed for independence", but it has a body: cables, satellites and "computer servers housed in buildings in cities from New York to Nairobi". The state "would soon learn to leverage its control of physical space to gain control over our platonic realm."
+
+Against this Assange sets one physical fact, that strong encryption is cheap to use and prohibitively costly to break without the key:
+
+> Strong cryptography can resist an unlimited application of violence. No amount of coercive force will ever solve a math problem.
+>
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+From it he derives a political claim, "Cryptography is the ultimate form of non-violent direct action", and a warning about the alternative: "the universality of the internet will merge global humanity into one giant grid of mass surveillance and mass control." This is [[public-key-cryptography|public-key cryptography]] read as a shift in the [[offense-defense-balance-of-technology|balance between offense and defense]].
+
+## The Discussion
+
+The chapters move from surveillance ("Increased Communication Versus Increased Surveillance", "The Militarization of Cyberspace", "Private Sector Spying") through two paired chapters on remedies, "Fighting Total Surveillance With the Laws of Man" and "Fighting Total Surveillance With the Laws of Physics", to politics, economics and censorship.
+
+**Law or physics.** The four differ on how much to expect from legislation. Zimmermann, a campaigner, wants both tracks: "I think we have to develop the two approaches in parallel." Assange is the sceptic: "I don’t think that policy or legislative reform is the way", though the opponent should not be given "a free kick either".
+
+**Infrastructure.** The sharpest internal disagreement is over [[self-hosting|self-hosting]]. Müller-Maguhn holds that "our role is to keep decentralized, have our own infrastructure"; Assange replies that centralized services are cheaper and easier, and that local alternatives "simply will not be competitive".
+
+**Money.** The participants treat payment as part of the same problem, having watched the financial blockade of WikiLeaks. Müller-Maguhn concludes that "we need our own money". They discuss [[bitcoin|Bitcoin]], then three years old, with interest and reservations. Assange calls it "a very interesting hybrid", private in its account holders and public in its transactions. Zimmermann thinks it "has excellent concepts but some flaws", and Müller-Maguhn judges it "the most successful attempt to introduce a digital currency for the last ten years".
+
+**Censorship.** Müller-Maguhn recalls [[john-gilmore|John Gilmore]]'s line that "The Net interprets censorship as damage and routes around it", and gives the later generation's verdict on it: "a mixture of technical interpretation combined with an optimistic impact view, a kind of wishful thinking and also a kind of self-fulfilling prophecy."
+
+## Reading It
+
+The book is useful as a corrective inside the cypherpunk tradition. It keeps the founding claim that cryptography limits what force can do, and drops the founding assumption that the network is beyond the state's reach. Its authors are activists arguing a case, three of them describe personal harassment by governments, and Assange is a polarizing figure; the text should be read as advocacy by participants. Because it is a four-way conversation, a quotation should always be credited to its speaker and not to "the book".
+
+## See Also
+
+- [[julian-assange|Julian Assange]] - lead author; founder of WikiLeaks
+- [[self-hosting|Self-Hosting]] - the infrastructure debate between Assange and Müller-Maguhn
+- [[john-perry-barlow|John Perry Barlow]] - author of the 1996 declaration the introduction answers
+- [[john-gilmore|John Gilmore]] - the original cypherpunk whose "routes around it" line the participants reassess
+- [[censorship-resistance|Censorship Resistance]] - the property the book finds harder to keep than the 1990s expected
+- [[financial-surveillance|Financial Surveillance]] - the payment chokepoints the participants want to escape
+- [[tor|Tor]] - the anonymity network Appelbaum worked on
+- [[crypto-anarchy|Crypto Anarchy]] - the first-generation program this book revises
+- [[cypherpunk|Cypherpunk]] - topic map for the movement
+
+## Sources
+
+- [Cypherpunks: Freedom and the Future of the Internet (Full Text Aggregate)](https://archive.org/details/CypherpunksFreedomAndTheFutureOfTheInternet_201708) - the full book: introduction, participants, and the discussion chapters
+
+---
+
 ## The Cypherpunks Mailing List
 URL: /references/cypherpunks-mailing-list
 Category: reference
 
 # The Cypherpunks Mailing List
 
-> [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] was the forum — founded by [[eric-hughes|Eric Hughes]], [[timothy-c-may|Tim May]], and John Gilmore in 1992 — where the cypherpunk movement worked out its program in public: build privacy with deployed code rather than petition for it. What is cited here is a curated subset of roughly thirty posts — cypherpunks-list messages from 1992 to 1998, plus two 2008–2009 messages from the separate Metzdowd cryptography list — tracing one line from anonymous remailers and Chaumian digital cash, through the Clipper and key-escrow fights, to [[hashcash|Hashcash]], b-money, and the bridge to the cryptography mailing list where [[bitcoin-whitepaper|Bitcoin]] was announced.
+> [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] was the forum — founded by [[eric-hughes|Eric Hughes]], [[timothy-c-may|Tim May]], and [[john-gilmore|John Gilmore]] in 1992 — where the cypherpunk movement worked out its program in public: build privacy with deployed code rather than petition for it. What is cited here is a curated subset of roughly thirty posts — cypherpunks-list messages from 1992 to 1998, plus two 2008–2009 messages from the separate Metzdowd cryptography list — tracing one line from anonymous remailers and Chaumian digital cash, through the Clipper and key-escrow fights, to [[hashcash|Hashcash]], b-money, and the bridge to the cryptography mailing list where [[bitcoin-whitepaper|Bitcoin]] was announced.
 
 ## Text Status
 
@@ -14049,6 +14403,7 @@ The mailing list is the connective primary-source substrate beneath the wiki's c
 - [[nick-szabo|Nick Szabo]] - list participant whose later work bridges to Austrian monetary theory
 - [[satoshi-nakamoto|Satoshi Nakamoto]] - announced Bitcoin on the later Metzdowd cryptography list
 - [[digital-cash-history|Lessons from Digital-Cash History]] - Why pre-Bitcoin alternative monies failed and what Bitcoin's design escaped
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -14628,7 +14983,7 @@ Category: reference
 
 ## Founding and mission
 
-The EFF was founded in July 1990 by [[john-perry-barlow|John Perry Barlow]], the software entrepreneur Mitch Kapor, and John Gilmore, in response to what they saw as government overreach against early online communities. Its mission is the defence of free expression, privacy, and innovation online — pursued through litigation, policy advocacy, and technical projects. Where the cypherpunks' answer to threatened privacy was to *write code*, the EFF's was to fight for the legal space in which that code could be written, published, and used. (The EFF's founding details here are widely documented common knowledge, not drawn from the source this page cites.)
+The EFF was founded in July 1990 by [[john-perry-barlow|John Perry Barlow]], the software entrepreneur Mitch Kapor, and [[john-gilmore|John Gilmore]], in response to what they saw as government overreach against early online communities. Its mission is the defence of free expression, privacy, and innovation online — pursued through litigation, policy advocacy, and technical projects. Where the cypherpunks' answer to threatened privacy was to *write code*, the EFF's was to fight for the legal space in which that code could be written, published, and used. (The EFF's founding details here are widely documented common knowledge, not drawn from the source this page cites.)
 
 ## The Crypto Wars
 
@@ -14649,6 +15004,7 @@ The EFF sits at the intersection of the wiki's [[cypherpunk|cypherpunk]] and [[p
 - [[bernstein-v-united-states-1999|Bernstein v. United States]] - the case that won it
 - [[pgp-and-the-crypto-wars|PGP and the Crypto Wars]] - the fight over Clipper, key escrow, and export controls
 - [[cypherpunk|Cypherpunk]] - the movement whose technical program the EFF's legal work complemented
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -14662,7 +15018,7 @@ Category: reference
 
 # Eric Hughes
 
-> [[eric-hughes|Eric Hughes]] is a mathematician and cypherpunk — the author of *A Cypherpunk's Manifesto* (1993) and, with [[timothy-c-may|Timothy C. May]] and John Gilmore, a co-founder of the cypherpunks mailing list that gave the movement its name. His manifesto is the movement's compact statement of purpose.
+> [[eric-hughes|Eric Hughes]] is a mathematician and cypherpunk — the author of *A Cypherpunk's Manifesto* (1993) and, with [[timothy-c-may|Timothy C. May]] and [[john-gilmore|John Gilmore]], a co-founder of the cypherpunks mailing list that gave the movement its name. His manifesto is the movement's compact statement of purpose.
 
 ## A Cypherpunk's Manifesto
 
@@ -14690,6 +15046,7 @@ Hughes sits at the founding of the [[cypherpunk|cypherpunk]] thread alongside [[
 - [[privacy-and-cryptography|Privacy and Cryptography]] - the tradition his manifesto launches
 - [[censorship-resistance|Censorship Resistance]] - a property his selective-revelation definition underwrites
 - [[john-perry-barlow|John Perry Barlow]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -16027,6 +16384,78 @@ Ryan McMaken's framing is the one that keeps the argument tractable: judge the p
 
 ---
 
+## John Gilmore
+URL: /references/john-gilmore
+Category: reference
+
+# John Gilmore
+
+> [[john-gilmore|John Gilmore]] is one of the original [[cypherpunk|cypherpunks]]: a co-founder of the [[electronic-frontier-foundation|Electronic Frontier Foundation]] and of the [[cypherpunks-mailing-list|cypherpunks mailing list]], which ran on his own machine. Where [[timothy-c-may|Tim May]] supplied the movement's theory and [[eric-hughes|Eric Hughes]] its manifesto, Gilmore supplied its infrastructure and much of its litigation. He is best known for one sentence about censorship.
+
+## The Host of the Cypherpunks
+
+After the first cypherpunk meeting in 1992, May's *Cyphernomicon* records, "John Gilmore offered his site to host a mailing list, and his company's offices to hold monthly meetings". Hughes opened the list that September with thanks to Gilmore "for space on hoptoad". The list address was at toad.com, and the *Cyphernomicon* describes the arrangement as an anarchy with "no leadership beyond what is provided by the power of speech", apart from a slight "final say" resting with Hughes as maintainer "and the machine owner, John Gilmore".
+
+That final say was tested. A moderation experiment on the list in early 1997 drew bitter complaints, and one poster in the curated list archive denounces "the moderation/censorship experiment/dictatorship of Gilmore/Sandfort". The episode shows the limit of a movement's independence when it runs on one person's server: whoever owns the machine can be asked, and can decide, to filter it.
+
+Gilmore also contributed to the technical discussion. On [[anonymous-remailers|anonymous remailers]] he argued in January 1993 for mailers that pass on a message body unaltered, because that "permits you to send ANY body through that mailer and rely on its faithful arrival at the destination."
+
+## The Crypto Wars
+
+Gilmore was a co-founder of the EFF, as was [[john-perry-barlow|John Perry Barlow]]. During the [[pgp-and-the-crypto-wars|crypto wars]] he worked on three fronts.
+
+**Clipper.** He was a leading critic of the [[key-escrow-and-clipper-chip|Clipper chip]]. An essay the *Cyphernomicon* reproduces explains why Clipper was worse than leaving things as they were: "If Clipper succeeds, it will be by displacing real secure encryption." He filed Freedom of Information Act requests with the Clipper key "escrow agents" for the database of key components, and wrote in a newspaper editorial that "we want the public to see a serious debate about why the Constitution should be burned in order to save the country."
+
+**Export controls.** On his own account he started the case that became [[bernstein-v-united-states-1999|Bernstein v. United States]]:
+
+> I instigated a lawsuit to correct this, with Dan Bernstein as plaintiff and the Electronic Frontier Foundation backing him up. I was a technical advisor to the lawyers in the case.
+>
+> — [[john-gilmore|John Gilmore]], “Encryption Policy” (personal website)
+
+The case produced the ruling that source code is protected expression (see [[code-as-speech|code as speech]]). Gilmore's view of the rules that replaced the old ones was unchanged: "They need to not just be "reformed" but scrapped."
+
+**DES.** "I led the team that built the world's first publicly announced DES Cracker", he writes, a machine that finds the key to messages encrypted under the government's Data Encryption Standard. His account of the standard's history is an accusation: the National Security Agency shortened the keys when the scheme was standardized, then "spent the next 25 years lying to us about how secure the scheme is". The machine was the demonstration.
+
+His stated motive is a theory of the state's interest: "The US government is deathly afraid of its own citizens (and non-US-citizens) having access to good encryption." He guessed that the real stake was "a wiretap-based power base" built up by the intelligence agencies.
+
+## "Routes Around It"
+
+Gilmore's most quoted line is not in his own writings as collected here. It reaches this wiki's sources second-hand, as Andy Müller-Maguhn recalls it in 2012:
+
+> “The Net interprets censorship as damage and routes around it.”
+>
+> — [[john-gilmore|John Gilmore]], as quoted by Andy Müller-Maguhn in [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
+
+The book's notes say the phrase "was first quoted in: “First Nation in Cyberspace,” Time Magazine, December 6, 1993." May had already taken it as policy in 1994: "Treat censorship as a problem to be routed around (as John Gilmore suggests), not as something that needs to be compromised on."
+
+The sentence became the short form of 1990s confidence that the network's design made it ungovernable, and the later cypherpunks qualified it. Müller-Maguhn calls it "a mixture of technical interpretation combined with an optimistic impact view, a kind of wishful thinking and also a kind of self-fulfilling prophecy", while crediting Gilmore, "one of the fore-thinkers of cypherpunk", with leading things in that direction. [[julian-assange|Assange]] adds that it was true of Usenet, where every participant ran a server. The line is best read as a description of a particular architecture, one with no central point, and it holds only where that architecture does. That is the question examined under [[censorship-resistance|censorship resistance]] and [[peer-to-peer|peer-to-peer]] networks.
+
+## Later Litigation
+
+The 2012 book records one further case. In *Gilmore v. Gonzales* (9th Cir. 2006), according to its notes, Gilmore "took a case as far as the US Supreme Court to disclose the contents of a secret law", a security directive requiring identification to board an airplane. The court read the directive in private and ruled against him; its text was never disclosed.
+
+## See Also
+
+- [[electronic-frontier-foundation|Electronic Frontier Foundation]] - the organization he co-founded
+- [[cypherpunks-mailing-list|The Cypherpunks Mailing List]] - the list he hosted on toad.com
+- [[eric-hughes|Eric Hughes]] - co-founder and maintainer of the list
+- [[timothy-c-may|Timothy C. May]] - co-founder, whose Cyphernomicon records Gilmore's role
+- [[john-perry-barlow|John Perry Barlow]] - EFF co-founder
+- [[bernstein-v-united-states-1999|Bernstein v. United States (1999)]] - the export-control case he instigated
+- [[key-escrow-and-clipper-chip|Key Escrow and Clipper Chip]] - the scheme he fought
+- [[censorship-resistance|Censorship Resistance]] - where "routes around it" is tested
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 reassessment of his aphorism
+- [[cypherpunk|Cypherpunk]] - topic map for the movement
+
+## Sources
+
+- [The Cyphernomicon: Full Text](https://nakamotoinstitute.org/library/cyphernomicon/) - the founding of the list on Gilmore's machine, his remailer and Clipper statements, and May's use of "routed around"
+- [1990s Crypto Wars Dossier](https://web.archive.org/web/20011127065037id_/http://www.eff.org/Privacy/Clipper/) - Gilmore's "Encryption Policy" page (Bernstein, DES Cracker) and the Clipper FOIA file notes
+- [Cypherpunks Mailing List Curated Subset](https://cypherpunks.venona.com/) - Hughes's opening message and the 1997 moderation dispute
+- [Cypherpunks: Freedom and the Future of the Internet (Full Text Aggregate)](https://archive.org/details/CypherpunksFreedomAndTheFutureOfTheInternet_201708) - the "routes around it" line, its 1993 source, and Gilmore v. Gonzales
+
+---
+
 ## John Locke
 URL: /references/john-locke
 Category: reference
@@ -16159,7 +16588,7 @@ The argument is a claim about jurisdiction and consent. Cyberspace, Barlow write
 
 ## The EFF and the Cyber-Libertarian Register
 
-In 1990 Barlow co-founded the Electronic Frontier Foundation with Mitch Kapor and John Gilmore to defend civil liberties online — the organization that would later litigate the [[code-as-speech|code-as-speech]] cases that won First Amendment protection for cryptography. Barlow's role in the movement was rhetorical rather than technical: where [[eric-hughes|Eric Hughes]] told the cypherpunks to *write code* and [[timothy-c-may|Tim May]] supplied the crypto-anarchist analysis, Barlow supplied the anthem. (Barlow's biographical details here are widely documented common knowledge, not drawn from the Declaration this page cites.)
+In 1990 Barlow co-founded the Electronic Frontier Foundation with Mitch Kapor and [[john-gilmore|John Gilmore]] to defend civil liberties online — the organization that would later litigate the [[code-as-speech|code-as-speech]] cases that won First Amendment protection for cryptography. Barlow's role in the movement was rhetorical rather than technical: where [[eric-hughes|Eric Hughes]] told the cypherpunks to *write code* and [[timothy-c-may|Tim May]] supplied the crypto-anarchist analysis, Barlow supplied the anthem. (Barlow's biographical details here are widely documented common knowledge, not drawn from the Declaration this page cites.)
 
 ## Sweep and Overreach
 
@@ -16179,6 +16608,8 @@ Barlow marks the exuberant, political edge of the [[cypherpunk|cypherpunk]] thre
 - [[the-cybereconomy|The Cybereconomy]] - the economic form of Barlow's borderless cyberspace
 - [[jurisdictional-competition|Jurisdictional Competition]] - the sober version of the sovereignty claim
 - [[electronic-frontier-foundation|Electronic Frontier Foundation]]
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -16279,11 +16710,11 @@ That is the context for the book's long discussion of [[bitcoin|Bitcoin]], where
 
 ## A Call to Cryptographic Arms
 
-*Cypherpunks: Freedom and the Future of the Internet* (OR Books, 2012) grew out of a discussion Assange held on March 20, 2012, "while under house arrest in the United Kingdom awaiting extradition", with Jacob Appelbaum, Andy Müller-Maguhn, and Jérémie Zimmermann. Its introduction — "This book is not a manifesto. There is not time for that. This book is a warning." — is the sharpest late statement of the crypto-anarchist thesis, restated as civilizational stakes:
+[[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] (OR Books, 2012) grew out of a discussion Assange held on March 20, 2012, "while under house arrest in the United Kingdom awaiting extradition", with Jacob Appelbaum, Andy Müller-Maguhn, and Jérémie Zimmermann. Its introduction — "This book is not a manifesto. There is not time for that. This book is a warning." — is the sharpest late statement of the crypto-anarchist thesis, restated as civilizational stakes:
 
 > The world is not sliding, but galloping into a new transnational dystopia. This development has not been properly recognized outside of national security circles. It has been hidden by secrecy, complexity and scale. The internet, our greatest tool of emancipation, has been transformed into the most dangerous facilitator of totalitarianism we have ever seen. The internet is a threat to human civilization.
 >
-> — [[julian-assange|Julian Assange]], *Cypherpunks: Freedom and the Future of the Internet*
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
 
 Against the occupied internet the book sets a fact of physics — "the universe smiles on encryption":
 
@@ -16293,7 +16724,7 @@ Against the occupied internet the book sets a fact of physics — "the universe 
 >
 > Strong cryptography can resist an unlimited application of violence. No amount of coercive force will ever solve a math problem.
 >
-> — [[julian-assange|Julian Assange]], *Cypherpunks: Freedom and the Future of the Internet*
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
 
 The book calls itself "a watchman’s shout in the night", and its program is stated in one line: "Our task is to secure self-determination where we can, to hold back the coming dystopia where we cannot, and if all else fails, to accelerate its self-destruction." Eight months after publication, the [[snowden-disclosures|Snowden disclosures]] moved the warning from cypherpunk prediction to documented public record.
 
@@ -16313,6 +16744,7 @@ The contested ground is real and this wiki's framing is honestly partisan. Criti
 - [[censorship-resistance|Censorship Resistance]] - the property the mass-mirroring and the banking blockade made a live political question
 - [[snowden-disclosures|The Snowden Disclosures]] - June 2013: the book's warning confirmed by the state's own documents
 - [[farewell-to-westphalia|Farewell to Westphalia]] - the 2025 post-state governance book dedicated to Assange
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 
@@ -16764,6 +17196,7 @@ The current raw source was re-extracted on 2026-06-17 from the official Mises In
 - [[hundred-percent-reserve-banking|100% Reserve Banking]] - Rothbardian normative position that demand deposits and bank-issued notes must be 100% covered by money proper held in reserve
 - [[rothbard-on-fed-induced-boom|Rothbard on Fed-Induced Booms]] - Rothbard's claim that the boom-bust cycle is generated by bank credit expansion
 - [[the-mystery-of-banking|The Mystery of Banking]] - Rothbard's 1983 (2nd ed 2008) book-length popular treatment of money, banking, central banking, and the 100%-reserve case
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -18646,7 +19079,7 @@ Category: reference
 
 ## What Is Known Here
 
-The primary raw source for this entry is the whitepaper itself. It gives the author name "Satoshi Nakamoto", the email address used on the paper, and the title *Bitcoin: A Peer-to-Peer Electronic Cash System*. The curated cypherpunks-list subset adds one further public act: Satoshi's announcement, dated 8 January 2009, that the first Bitcoin software release (v0.1) was available — moving the design from paper to running code. Neither source provides a biography, nationality, institutional affiliation, or legal identity. For that reason, this article treats Satoshi primarily as an authorial handle attached to a public design and its first implementation.
+The primary raw source for this entry is the whitepaper itself. It gives the author name "Satoshi Nakamoto", the email address used on the paper, and the title *Bitcoin: A Peer-to-Peer Electronic Cash System*. The curated cypherpunks-list subset adds one further public act: Satoshi's announcement, dated 8 January 2009, that the first Bitcoin software release (v0.1) was available — moving the design from paper to running code. A third source, Satoshi's November 2008 replies on the Cryptography mailing list, shows the design being defended against its first critics. None of the three provides a biography, nationality, institutional affiliation, or legal identity. For that reason, this article treats Satoshi primarily as an authorial handle attached to a public design and its first implementation.
 
 The confidence level is medium because two kinds of claims are being kept separate. The paper's contents, design sections, and cited references are high-confidence primary-source facts. Claims about the person or group behind the pseudonym are low-confidence unless supported by independent primary material, which is not part of this entry's source base.
 
@@ -18668,6 +19101,24 @@ The whitepaper is a synthesis rather than an isolated invention. It cites [[wei-
 
 Satoshi's distinctive move is to combine the pieces into a live consensus process. Proof of work is not only a way to create costly tokens; it is the voting and ordering mechanism. Digital signatures are not enough without a public history, and a public history is not enough without a Sybil-resistant rule for choosing among histories. The longest proof-of-work chain supplies that rule.
 
+## On the Cryptography List, November 2008
+
+After announcing the paper on the Cryptography mailing list, Satoshi spent the first weeks of November 2008 answering objections there. The fourteen replies are the earliest record of the design being defended, and they add three things the whitepaper does not say.
+
+**How the work was done.** The code came before the paper: "I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper."
+
+**What problem it solves.** Pressed on how nodes can agree without a central authority, Satoshi named the classical problem directly: "The proof-of-work chain is a solution to the Byzantine Generals' Problem." (See [[byzantine-generals-and-double-spending|Byzantine generals and double spending]].) On scale, Satoshi did not expect every user to run a full node forever. Light verification would serve ordinary users, and node operation "would be left more and more to specialists with server farms of specialized hardware."
+
+**What it is for.** The list was technical, and its moderator stepped in during the thread to rule out "the politics of money". Satoshi's two political remarks are correspondingly brief. To a list member who objected that "You will not find a solution to political problems in cryptography", the answer was a bounded claim:
+
+> Yes, but we can win a major battle in the arms race and gain a new territory of freedom for several years.
+>
+> — [[satoshi-nakamoto|Satoshi Nakamoto]], Cryptography mailing list, 6 November 2008
+
+The claim is not that cryptography ends politics. It is that a design without a center changes the contest, and the next sentence gives the reason: "Governments are good at cutting off the heads of a centrally controlled networks like Napster, but pure P2P networks like Gnutella and Tor seem to be holding their own." This is the [[peer-to-peer|peer-to-peer]] lesson applied to money, stated with its own time limit, "for several years".
+
+The second remark came in reply to [[hal-finney|Hal Finney]], who had suggested that people might run nodes out of a sense that the system was socially valuable: "It's very attractive to the libertarian viewpoint if we can explain it properly. I'm better with code than with words though." The sentence is the nearest thing in these sources to a statement of Satoshi's politics, and in the same breath he doubts his own ability to put the case into words.
+
 ## Privacy and Its Boundaries
 
 Section 10 makes Satoshi's privacy model explicit. Bitcoin cannot use the traditional banking privacy model because all transactions must be publicly announced. It instead breaks the information flow by keeping public keys pseudonymous and recommends a new key pair for each transaction. This is not full anonymity. Multi-input transactions reveal linkage, and key-owner identification can reveal transaction clusters.
@@ -18685,6 +19136,8 @@ That limitation is important for [[privacy-and-cryptography|Privacy and Cryptogr
 - [[softwar|Softwar]] - later national-security interpretation of Bitcoin proof of work
 - [[privacy-and-cryptography|Privacy and Cryptography]] - topic map for Bitcoin's cryptographic context
 - [[cypherpunk|Cypherpunk]] - topic map for the cypherpunk thread that this article participates in
+- [[peer-to-peer|Peer-to-Peer]] - the centerless architecture Satoshi credited with "holding their own" against governments
+- [[self-hosting|Self-Hosting]] - who runs the nodes, a question Satoshi expected to resolve toward specialists
 
 - [[hal-finney|Hal Finney]] - first Bitcoin receiver and early correspondent with Satoshi
 - [[hashcash|Hashcash]] - Adam Back's proof-of-work cost-function: non-interactive, publicly verifiable tokens that impose a real computational cost, cited in the whitepaper
@@ -18699,6 +19152,7 @@ That limitation is important for [[privacy-and-cryptography|Privacy and Cryptogr
 
 - [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) - Satoshi's 2008 paper, including abstract, 12 numbered sections, and references
 - [Cypherpunks Mailing List (Curated Subset)](https://cypherpunks.venona.com/) - source for Satoshi's 8 January 2009 "Bitcoin v0.1 released" announcement
+- [Satoshi Nakamoto on the Cryptography Mailing List, November 2008](https://www.metzdowd.com/pipermail/cryptography/2008-November/thread.html) - the fourteen replies in the thread "Bitcoin P2P e-cash paper": scaling, the Byzantine Generals' Problem, "a new territory of freedom", and "the libertarian viewpoint"
 
 ---
 
@@ -19371,6 +19825,7 @@ This book is in dialogue with several other sources. The natural-law foundation 
 - [[natural-law|Natural Law]] - The wiki's natural-law hub: the classical lineage of reason-knowable justice above positive law, from Aristotle and Cicero through Aquinas, Grotius, Locke
 - [[ethics-vs-morality|Ethics vs Morality]]
 - [[os-fundamentos-objetivos-da-justica|Os Fundamentos Objetivos da Justiça]] - a 2026 deductive treatise in the same natural-rights project, departing from Rothbard on property, punishment and legal capacity
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 
@@ -20334,6 +20789,24 @@ Their central forecast is that the microprocessor inverts the trend of the indus
 - **Jurisdictions as products.** With wealth mobile, governments "will ultimately have little choice but to treat populations in territories they serve more like customers, and less in the way that organized criminals treat the victims of a shakedown racket." See [[jurisdictional-competition|Jurisdictional Competition]].
 - **The Sovereign Individual.** The book's title names a predicted social type: a mobile, high-skill, denationalized person who achieves "financial escape velocity" from predatory taxation and enjoys a kind of "diplomatic immunity" from politics. The authors expect this liberation to be deeply unequal — a "cognitive elite" rises while the redistributive politics of the industrial mass society decays into what they call the twilight of democracy and a nationalist backlash they title *Nationalism, Reaction, and the New Luddites* — "the coming Luddite reaction."
 
+## Intelligent Agents
+
+A less noticed forecast in Chapter 6 concerns software that acts for its owner. The authors start from early "bots" and from [[aristotle|Aristotle]]'s description of slaves as "tools with a voice", and predict machines that "will be able to speak and follow instructions, and even handle complex assignments." They call these *digital servants* or *intelligent agents*, and expect them to work as "secretaries, advertising agents, travel agents, bank tellers, and bureaucrats." One-person firms, they write, "will be able to rely upon an array of digital servants to perform a wide variety of office functions".
+
+The political point is that agents multiply the individual:
+
+> The individual will no longer be singular, but potentially an ensemble of dozens or perhaps even thousands of activities undertaken through intelligent agents.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+This raises "the productive capability of the most talented individuals", which is the economic basis of the Sovereign Individual, and the authors extend it to protection. An individual's agents could go on acting after the individual's death, so that killing someone would no longer end that person's capacity to retaliate; the book calls this "one of the more revolutionary innovations in the logic of violence in the whole of history." Agents thereby join flight, concealment and hired guards as a means of defense, with one advantage over human protectors:
+
+> The new intelligent agents of the Information Age, although their activities will be largely confined to cyberspace, add a new alternative. Their loyalties, unlike those of the mercenaries, private guards, and even remote cousins, will be beyond dispute.
+>
+> — [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|William Rees-Mogg]], [[the-sovereign-individual|The Sovereign Individual]]
+
+The loyalty claim is the part to read critically. It assumes the agent runs under its owner's sole control. An agent operated by a company on that company's machines answers to its operator as well as to its user, which is the concern behind [[self-hosting|self-hosting]] and [[trusted-third-parties-as-security-holes|trusted third parties as security holes]]. The book also assumes agents serve the individual against the state; the same tools are available to states.
+
 ## Place in This Wiki
 
 This is an external, popularly-published forecast, not a libertarian treatise, and not all of its predictions have aged equally well — its timeline, its determinism about violence, and its sometimes triumphalist treatment of inequality are contestable. But it sits at a hinge between two clusters of this wiki. On one side it shares the [[evolution-of-the-state|state-evolution]] and protection-pricing logic of [[franz-oppenheimer|Oppenheimer]], [[albert-jay-nock|Nock]], [[charles-tilly|Tilly]], and Frederic Lane (whom the authors cite directly). On the other it converges with the [[cypherpunk|cypherpunk]] program of escape through cryptography — not as a forerunner of it, since [[crypto-anarchy|crypto anarchy]] was already stated in 1988 and elaborated by 1994 — nine years and three years, respectively, before this book reached its readers — while its cybercash forecast does run ahead to the Bitcoin debate. What it joins, more explicitly than anything else in this corpus, are those two lines: that the state is a protection racket whose price is set by the cost of violence, and that technology is about to crash that price.
@@ -20362,10 +20835,12 @@ Confidence is medium: the book can be summarized faithfully and directly from th
 - [[farewell-to-westphalia|Farewell to Westphalia]] - Hope & Ludlow's 2025 book: the nation-state is a 380-year-old governance technology; blockchain communities — voluntary, exit-based, borderless — are the successor under construction.
 - [[secession|Secession]]
 - [[flag-theory|Flag Theory]] - an individual practice of the exit the book forecasts for mobile capital
+- [[tyranny-of-place|The Tyranny of Place]] - the book's name for the immobility that made people and wealth taxable
+- [[self-hosting|Self-Hosting]] - the condition under which an agent's loyalty is beyond dispute
 
 ## Sources
 
-- [The Sovereign Individual (Full Text Aggregate)](https://archive.org/details/the-sovereign-individual-james-dale-davidson-william-rees-mogg) - full OCR text from the Internet Archive; Chapters 1 (the four stages and the Sovereign Individual), 6 (the megapolitics of the information age), 7 (the cybereconomy and cybercash), and 10-12 for the political consequences and the conclusion
+- [The Sovereign Individual (Full Text Aggregate)](https://archive.org/details/the-sovereign-individual-james-dale-davidson-william-rees-mogg) - full OCR text from the Internet Archive; Chapters 1 (the four stages and the Sovereign Individual), 6 (the megapolitics of the information age, including intelligent agents), 7 (the cybereconomy and cybercash), and 10-12 for the political consequences and the conclusion
 
 ---
 
@@ -20850,6 +21325,7 @@ The confidence level is medium. The primary-source claims about the manifesto an
 - [[eric-hughes|Eric Hughes]]
 - [[john-perry-barlow|John Perry Barlow]]
 - [[silk-road|Silk Road]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
@@ -22695,6 +23171,7 @@ New to this hub? Read these five, in order:
 - [[murray-n-rothbard|Murray N. Rothbard]] - heir who systematized the Misesian framework
 - [[hans-hermann-hoppe|Hans-Hermann Hoppe]] - property-theoretic restater of the comparative-systems analysis
 - [[praxeology|Praxeology]] - methodological core of the school
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - rent as the price of a durable good's services, and capital value as the discounted sum of rents
 - [[economic-calculation-problem|Economic Calculation Problem]] - the school's distinctive critique of socialism
 - [[knowledge-problem|Knowledge Problem]] - Hayek's complementary epistemic critique
 - [[austrian-business-cycle-theory|Austrian Business Cycle Theory]] - the school's macroeconomic theory
@@ -22853,6 +23330,9 @@ New to this hub? Read these five, in order:
 - [[shelling-out|Shelling Out]] - the Mengerian/Misesian bridge from Szabo
 - [[public-key-cryptography|Public-Key Cryptography]] - Diffie-Hellman foundation
 - [[timothy-c-may|Timothy C. May]] - crypto-anarchy anchor author
+- [[john-gilmore|John Gilmore]] - EFF and list co-founder who hosted the cypherpunks and fought Clipper and export controls
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation that revises the movement's 1990s optimism
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure, and Assange's objection that centralized services win on cost
 - [[nick-szabo|Nick Szabo]] - Austrian-cypherpunk bridge author
 - [[satoshi-nakamoto|Satoshi Nakamoto]] - pseudonymous Bitcoin whitepaper author
 - [[bitcoin-whitepaper|Bitcoin Whitepaper]] - 2008 design source
@@ -23019,6 +23499,7 @@ New to this hub? Read these five, in order:
 - [[crypto-anarchy|Crypto Anarchy]] - cypherpunk strategy for moving voluntary exchange beyond ordinary state surveillance and control
 - [[agorism-and-counter-economics|Agorism and Counter-Economics]] - Konkin's strategy-by-exit: grow the counter-economy until it displaces the state
 - [[flag-theory|Flag Theory]] - individual exit by spreading passport, residence, business and assets across countries so no one state holds them all
+- [[tyranny-of-place|The Tyranny of Place]] - immobility as what made people and wealth governable, and the medieval town as the precedent for exit
 - [[public-choice-and-rational-ignorance|Public Choice and Rational Ignorance]] - why liberty is systematically under-supplied through the ballot box
 - [[in-group-out-group-tribalism|In-Group/Out-Group Tribalism]] - the we-group/ethnocentrism sentiment nationalism mobilizes and individualism works against
 - [[timothy-c-may|Timothy C. May]] - author of the Crypto Anarchist Manifesto and the Cyphernomicon

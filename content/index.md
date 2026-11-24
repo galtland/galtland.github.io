@@ -8,8 +8,8 @@ Last updated: 2026-08-18
 
 ## Statistics
 
-- Sources: 234 raw documents (+ 4 news-lens items)
-- Articles: 372 compiled wiki articles (168 concepts, 184 references, 10 theses, 10 topics)
+- Sources: 235 raw documents (+ 4 news-lens items)
+- Articles: 377 compiled wiki articles (171 concepts, 186 references, 10 theses, 10 topics)
 - Outputs: 1 generated artifacts
 - Last compiled: 2026-06-26
 - Last lint: 2026-06-26

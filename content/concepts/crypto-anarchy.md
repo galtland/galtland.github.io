@@ -3,7 +3,7 @@ title: "Crypto Anarchy"
 volatility: warm
 category: concept
 created: 2026-05-27
-updated: 2026-08-10
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [cypherpunk, crypto-anarchy, cryptography, privacy, state-power, libertarianism]
 aliases: [Crypto-Anarchy, crypto anarchism, crypto anarchist thesis, Crypto Anarchist Manifesto, The Crypto Anarchist Manifesto]
@@ -96,6 +96,7 @@ The confidence level is medium because the article describes May's thesis accura
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[martin-hellman|Martin Hellman]]
 - [[free-software|Free Software]]
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 

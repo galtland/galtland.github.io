@@ -4,7 +4,7 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-11-23
 verified: 2026-07-03
 tags: [censorship-resistance, bitcoin, crypto-anarchy, permissionless, self-custody, nostr, tor, cypherpunk, code-as-speech, privacy]
 aliases: [Censorship Resistance, censorship-resistant, permissionless, unstoppable transactions, uncensorable]
@@ -57,6 +57,9 @@ Censorship resistance is a matter of *cost*, not an absolute, and its limits are
 - [[silk-road|Silk Road]]
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

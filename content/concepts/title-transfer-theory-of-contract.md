@@ -3,7 +3,7 @@ title: "The Title-Transfer Theory of Contract"
 volatility: cold
 category: concept
 created: 2026-06-24
-updated: 2026-08-11
+updated: 2026-11-23
 verified: 2026-06-24
 confidence: high
 tags: [title-transfer, contract, property-rights, implicit-theft, mere-promise, alienability, fraud, debt, restitution, penal-bond, murray-n-rothbard, williamson-evers, libertarian, austrian]
@@ -84,6 +84,7 @@ The theory is deceptively consequential. It reshapes contract law around a singl
 - [[cognitive-adequacy-and-tutela|Cognitive Adequacy and Tutela]] - the prior question of whether the consent transferring title was competent to the act
 - [[delimitation-and-the-origin-of-property|Delimitation and the Origin of Property]] - what makes a thing an individuated unit before any title to it can move
 - [[os-fundamentos-objetivos-da-justica|Os Fundamentos Objetivos da Justiça]] - a parallel contract theory built on the continuity of consent, voiding enslavement clauses by another route
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 

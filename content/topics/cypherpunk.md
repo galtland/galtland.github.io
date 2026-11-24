@@ -3,7 +3,7 @@ title: "Cypherpunk"
 volatility: warm
 category: topic
 created: 2026-05-28
-updated: 2026-08-05
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [cypherpunk, crypto-anarchy, cryptography, bitcoin, privacy, proof-of-work, austrian-economics, libertarianism]
 aliases: [cypherpunks, crypto-anarchism, cypherpunk movement]
@@ -69,6 +69,9 @@ New to this hub? Read these five, in order:
 - [[shelling-out|Shelling Out]] - the Mengerian/Misesian bridge from Szabo
 - [[public-key-cryptography|Public-Key Cryptography]] - Diffie-Hellman foundation
 - [[timothy-c-may|Timothy C. May]] - crypto-anarchy anchor author
+- [[john-gilmore|John Gilmore]] - EFF and list co-founder who hosted the cypherpunks and fought Clipper and export controls
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation that revises the movement's 1990s optimism
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure, and Assange's objection that centralized services win on cost
 - [[nick-szabo|Nick Szabo]] - Austrian-cypherpunk bridge author
 - [[satoshi-nakamoto|Satoshi Nakamoto]] - pseudonymous Bitcoin whitepaper author
 - [[bitcoin-whitepaper|Bitcoin Whitepaper]] - 2008 design source

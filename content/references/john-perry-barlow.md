@@ -3,7 +3,7 @@ title: "John Perry Barlow"
 volatility: cold
 category: reference
 created: 2026-07-16
-updated: 2026-07-16
+updated: 2026-11-23
 verified: 2026-07-16
 confidence: high
 tags: [john-perry-barlow, cypherpunk, cyberspace, electronic-frontier-foundation, internet-freedom, crypto-anarchy, sovereignty]
@@ -28,7 +28,7 @@ The argument is a claim about jurisdiction and consent. Cyberspace, Barlow write
 
 ## The EFF and the Cyber-Libertarian Register
 
-In 1990 Barlow co-founded the Electronic Frontier Foundation with Mitch Kapor and John Gilmore to defend civil liberties online — the organization that would later litigate the [[code-as-speech|code-as-speech]] cases that won First Amendment protection for cryptography. Barlow's role in the movement was rhetorical rather than technical: where [[eric-hughes|Eric Hughes]] told the cypherpunks to *write code* and [[timothy-c-may|Tim May]] supplied the crypto-anarchist analysis, Barlow supplied the anthem. (Barlow's biographical details here are widely documented common knowledge, not drawn from the Declaration this page cites.)
+In 1990 Barlow co-founded the Electronic Frontier Foundation with Mitch Kapor and [[john-gilmore|John Gilmore]] to defend civil liberties online — the organization that would later litigate the [[code-as-speech|code-as-speech]] cases that won First Amendment protection for cryptography. Barlow's role in the movement was rhetorical rather than technical: where [[eric-hughes|Eric Hughes]] told the cypherpunks to *write code* and [[timothy-c-may|Tim May]] supplied the crypto-anarchist analysis, Barlow supplied the anthem. (Barlow's biographical details here are widely documented common knowledge, not drawn from the Declaration this page cites.)
 
 ## Sweep and Overreach
 
@@ -48,6 +48,8 @@ Barlow marks the exuberant, political edge of the [[cypherpunk|cypherpunk]] thre
 - [[the-cybereconomy|The Cybereconomy]] - the economic form of Barlow's borderless cyberspace
 - [[jurisdictional-competition|Jurisdictional Competition]] - the sober version of the sovereignty claim
 - [[electronic-frontier-foundation|Electronic Frontier Foundation]]
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

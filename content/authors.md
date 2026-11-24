@@ -4,7 +4,7 @@ title: "Authors & Works"
 
 # Authors & Works
 
-An index of every author, thinker, and organization in the wiki, each with the works catalogued under them — generated at publish time from the reference pages (73 authors, 111 works).
+An index of every author, thinker, and organization in the wiki, each with the works catalogued under them — generated at publish time from the reference pages (74 authors, 112 works).
 
 ## A
 
@@ -110,6 +110,7 @@ An index of every author, thinker, and organization in the wiki, each with the w
 - **[Jason Lowery](/references/jason-lowery)**
   - [Softwar](/references/softwar)
 - **[Javier Milei](/references/javier-milei)**
+- **[John Gilmore](/references/john-gilmore)**
 - **[John Locke](/references/john-locke)**
   - [Second Treatise of Government](/references/the-second-treatise-of-government)
 - **[John Maynard Keynes](/references/john-maynard-keynes)**
@@ -122,6 +123,7 @@ An index of every author, thinker, and organization in the wiki, each with the w
   - [Mises and Hayek Dehomogenized](/references/mises-and-hayek-dehomogenized)
   - [Money, Sound and Unsound](/references/money-sound-and-unsound)
 - **[Julian Assange](/references/julian-assange)**
+  - [Cypherpunks: Freedom and the Future of the Internet](/references/cypherpunks-freedom-and-the-future-of-the-internet)
 
 ## K
 

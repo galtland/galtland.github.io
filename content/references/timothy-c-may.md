@@ -3,7 +3,7 @@ title: "Timothy C. May"
 volatility: cold
 category: reference
 created: 2026-05-27
-updated: 2026-06-09
+updated: 2026-11-23
 verified: 2026-06-09
 tags: [timothy-c-may, cypherpunk, crypto-anarchy, cryptography, privacy, libertarianism]
 aliases: [Tim May, Timothy May, T. C. May]
@@ -73,6 +73,7 @@ The confidence level is medium. The primary-source claims about the manifesto an
 - [[eric-hughes|Eric Hughes]]
 - [[john-perry-barlow|John Perry Barlow]]
 - [[silk-road|Silk Road]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 

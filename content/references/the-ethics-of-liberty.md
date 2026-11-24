@@ -3,7 +3,7 @@ title: "The Ethics of Liberty"
 volatility: warm
 category: reference
 created: 2026-05-05
-updated: 2026-08-11
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [rothbard, natural-rights, ethics, liberty, property-rights]
 aliases: [EoL, Rothbard's Ethics]
@@ -58,6 +58,7 @@ This book is in dialogue with several other sources. The natural-law foundation 
 - [[natural-law|Natural Law]] - The wiki's natural-law hub: the classical lineage of reason-knowable justice above positive law, from Aristotle and Cicero through Aquinas, Grotius, Locke
 - [[ethics-vs-morality|Ethics vs Morality]]
 - [[os-fundamentos-objetivos-da-justica|Os Fundamentos Objetivos da Justiça]] - a 2026 deductive treatise in the same natural-rights project, departing from Rothbard on property, punishment and legal capacity
+- [[rothbard-on-renting-and-owning|Rothbard on Renting and Owning]] - renting as buying a durable good's services, and what a tenant holds
 
 ## Sources
 

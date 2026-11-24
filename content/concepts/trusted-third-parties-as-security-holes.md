@@ -3,7 +3,7 @@ title: "Trusted Third Parties as Security Holes"
 volatility: warm
 category: concept
 created: 2026-05-27
-updated: 2026-08-07
+updated: 2026-11-23
 verified: 2026-06-18
 tags: [cypherpunk, security, cryptography, trusted-third-parties, protocols, intermediaries]
 aliases: [Trusted Third Parties Are Security Holes, TTP security holes, TTP minimization]
@@ -87,6 +87,7 @@ The confidence level is medium because the article applies Szabo's single essay 
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]]
 - [[whitfield-diffie|Whitfield Diffie]]
 - [[free-software|Free Software]]
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "Julian Assange"
 volatility: warm
 category: reference
 created: 2026-07-12
-updated: 2026-07-12
+updated: 2026-11-23
 verified: 2026-07-12
 tags: [julian-assange, wikileaks, cypherpunk, transparency, censorship-resistance, conspiracy-as-governance, banking-blockade, whistleblowing, crypto-anarchy]
 aliases: [Julian Assange, Assange, WikiLeaks]
@@ -40,11 +40,11 @@ That is the context for the book's long discussion of [[bitcoin|Bitcoin]], where
 
 ## A Call to Cryptographic Arms
 
-*Cypherpunks: Freedom and the Future of the Internet* (OR Books, 2012) grew out of a discussion Assange held on March 20, 2012, "while under house arrest in the United Kingdom awaiting extradition", with Jacob Appelbaum, Andy Müller-Maguhn, and Jérémie Zimmermann. Its introduction — "This book is not a manifesto. There is not time for that. This book is a warning." — is the sharpest late statement of the crypto-anarchist thesis, restated as civilizational stakes:
+[[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] (OR Books, 2012) grew out of a discussion Assange held on March 20, 2012, "while under house arrest in the United Kingdom awaiting extradition", with Jacob Appelbaum, Andy Müller-Maguhn, and Jérémie Zimmermann. Its introduction — "This book is not a manifesto. There is not time for that. This book is a warning." — is the sharpest late statement of the crypto-anarchist thesis, restated as civilizational stakes:
 
 > The world is not sliding, but galloping into a new transnational dystopia. This development has not been properly recognized outside of national security circles. It has been hidden by secrecy, complexity and scale. The internet, our greatest tool of emancipation, has been transformed into the most dangerous facilitator of totalitarianism we have ever seen. The internet is a threat to human civilization.
 >
-> — [[julian-assange|Julian Assange]], *Cypherpunks: Freedom and the Future of the Internet*
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
 
 Against the occupied internet the book sets a fact of physics — "the universe smiles on encryption":
 
@@ -54,7 +54,7 @@ Against the occupied internet the book sets a fact of physics — "the universe 
 >
 > Strong cryptography can resist an unlimited application of violence. No amount of coercive force will ever solve a math problem.
 >
-> — [[julian-assange|Julian Assange]], *Cypherpunks: Freedom and the Future of the Internet*
+> — [[julian-assange|Julian Assange]], [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]]
 
 The book calls itself "a watchman’s shout in the night", and its program is stated in one line: "Our task is to secure self-determination where we can, to hold back the coming dystopia where we cannot, and if all else fails, to accelerate its self-destruction." Eight months after publication, the [[snowden-disclosures|Snowden disclosures]] moved the warning from cypherpunk prediction to documented public record.
 
@@ -74,6 +74,7 @@ The contested ground is real and this wiki's framing is honestly partisan. Criti
 - [[censorship-resistance|Censorship Resistance]] - the property the mass-mirroring and the banking blockade made a live political question
 - [[snowden-disclosures|The Snowden Disclosures]] - June 2013: the book's warning confirmed by the state's own documents
 - [[farewell-to-westphalia|Farewell to Westphalia]] - the 2025 post-state governance book dedicated to Assange
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 

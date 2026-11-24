@@ -3,7 +3,7 @@ title: "Tor"
 volatility: warm
 category: concept
 created: 2026-07-13
-updated: 2026-08-06
+updated: 2026-11-23
 verified: 2026-07-13
 tags: [tor, onion-routing, anonymity, censorship-resistance, hidden-services, exit-nodes, jurisdictional-arbitrage, cypherpunk, privacy]
 aliases: [Tor, The Onion Router, onion routing, onion services, hidden services]
@@ -51,6 +51,8 @@ This is [[crypto-anarchy|Crypto Anarchy]] compiled into routing, and it is why T
 - [[crypto-wars-2|Crypto Wars 2]] - the chokepoint conflict in which Tor is the tool the usual pressure points cannot easily reach
 - [[jurisdictional-competition|Jurisdictional Competition]] - inter-jurisdictional arbitrage, which a Tor circuit performs at the level of individual relays
 - [[tor-the-second-generation-onion-router|Tor: The Second-Generation Onion Router]] - the 2004 design paper and full technical walkthrough
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's
+- [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
 
 ## Sources
 

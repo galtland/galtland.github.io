@@ -4,7 +4,7 @@ volatility: warm
 category: concept
 compiled-from: conversation
 created: 2026-07-16
-updated: 2026-07-16
+updated: 2026-11-23
 verified: 2026-07-16
 confidence: high
 tags: [free-software, open-source, copyleft, richard-stallman, gnu, gpl, cypherpunk, auditability, licensing]
@@ -46,3 +46,4 @@ Free software sits beneath the wiki's [[cypherpunk|cypherpunk]] and [[peer-to-pe
 - [[censorship-resistance|Censorship Resistance]] - the property open, auditable code underwrites
 - [[peer-to-peer|Peer-to-Peer and the BitTorrent Lineage]] - the architecture that pairs with open code
 - [[crypto-anarchy|Crypto Anarchy]] - the political program open tools serve
+- [[self-hosting|Self-Hosting]] - running one's own infrastructure instead of renting a platform's

@@ -3,7 +3,7 @@ title: "Bernstein v. United States (1999)"
 volatility: cold
 category: reference
 created: 2026-05-28
-updated: 2026-05-30
+updated: 2026-11-23
 verified: 2026-05-30
 tags: [libertarian, cypherpunk, bernstein-v-united-states, code-as-speech, first-amendment, export-controls, crypto-wars, court-ruling]
 aliases: [Bernstein v. USDOJ, Bernstein v. Department of State, Bernstein v. Department of Justice, Bernstein 1999, Snuffle case]
@@ -58,6 +58,7 @@ Bernstein did not make all regulation of software unconstitutional, and because 
 - [[cypherpunk|Cypherpunk]] - movement context for publishing cryptographic code
 - [[privacy-and-cryptography|Privacy and Cryptography]] - broader topic map for strong encryption and privacy tools
 - [[electronic-frontier-foundation|Electronic Frontier Foundation]]
+- [[john-gilmore|John Gilmore]] - EFF and cypherpunks-list co-founder who hosted the list and fought Clipper and export controls
 
 ## Sources
 
