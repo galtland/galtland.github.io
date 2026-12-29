@@ -3,13 +3,13 @@ title: "Agorism and Counter-Economics"
 volatility: warm
 category: concept
 created: 2026-06-08
-updated: 2026-11-17
-verified: 2026-06-18
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [samuel-edward-konkin, agorism, counter-economics, strategy, anarchism, black-market, grey-market, parallel-economy, libertarianism]
-summary: "Konkin's 1980 agorist strategy: grow the counter-economy — all peaceful exchange the state forbids, taxes, or regulates — until voluntary trade displaces the state. The strategy-by-exit answer to libertarian adoption, requiring no change in human nature; the ancestor of the cypherpunk parallel economy."
+summary: "Konkin's 1980 agorist strategy: grow the counter-economy — peaceful human actions that evade, avoid, and defy the state — until voluntary trade displaces the state. The strategy-by-exit answer to libertarian adoption, requiring no change in human nature; the ancestor of the cypherpunk parallel economy."
 aliases: [agorism, counter-economics, counter-economy, new libertarianism, Konkin strategy]
 confidence: medium
-short: "Konkin's strategy of growing the counter-economy — all peaceful exchange the state forbids, taxes, or regulates — until voluntary trade displaces the state, requiring no change in human nature."
+short: "Konkin's strategy of growing the counter-economy — peaceful exchange that evades, avoids, and defies the state — until voluntary trade displaces the state, requiring no change in human nature."
 ---
 
 # Agorism and Counter-Economics
@@ -18,7 +18,7 @@ Agorism is the strategy half of the libertarian question — not *what* a free s
 
 ## Counter-economics as the means
 
-Konkin's wager is that the free society is reached by *doing* it, not by winning elections or converting a majority first. The **counter-economy** is the sum of all peaceful market activity the state forbids, taxes, or regulates — black markets, grey markets, untaxed work, smuggling, and any exchange conducted outside the state's permission. Agorists are simply counter-economists who have added the libertarian consciousness that what they are doing is right. The manifesto's structure makes the order of operations explicit: statism is the condition, agorism the goal, counter-economics the means, and revolution the cumulative result of the means scaling up.
+Konkin's wager is that the free society is reached by *doing* it, not by winning elections or converting a majority first. **Counter-economic activity**, in his definition, is "human actions that evade, avoid, and defy the State" — black markets, grey markets, untaxed work, smuggling, and any peaceful exchange conducted outside state compliance or permission. Ordinary taxed or regulated trade that complies with the state is *not* counter-economic. Agorists are simply counter-economists who have added the libertarian consciousness that what they are doing is right. The manifesto's structure makes the order of operations explicit: statism is the condition, agorism the goal, counter-economics the means, and revolution the cumulative result of the means scaling up.
 
 > Slowly but steadily we will move to the free society, turning more counter-economists on to libertarianism and more libertarians on to counter-economics, finally integrating theory and practice.
 >

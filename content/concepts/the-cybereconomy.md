@@ -3,8 +3,8 @@ title: "The Cybereconomy"
 volatility: warm
 category: concept
 created: 2026-06-09
-updated: 2026-11-23
-verified: 2026-06-18
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [cybereconomy, cybercash, cybermoney, digital-money, james-dale-davidson, william-rees-mogg, sovereign-individual, information-age, denationalized-money, cypherpunk]
 aliases: [cybereconomy, cybercash, cybermoney, the cybereconomy, digital cash]
 confidence: medium
@@ -35,7 +35,7 @@ Writing in 1997, the authors explicitly framed this as the fulfillment of [[frie
 
 The cybereconomy forecast sits squarely alongside the [[cypherpunk|cypherpunk]] program: it shares with [[crypto-anarchy|crypto anarchy]] the premise that strong cryptography opens zones of exchange that states cannot surveil, tax, or censor. Where [[timothy-c-may|Tim May]] reasons from the cryptographer's primitives outward, Davidson and Rees-Mogg reason from the investor's and historian's view of capital mobility inward, and arrive at the same place.
 
-Confidence is medium. The cybercash prediction was substantially vindicated by the later emergence of cryptocurrency, and it is corroborated by independent wiki sources on currency competition and digital cash. But the broader claim — that the cybereconomy would by now have hollowed out the nation-state's tax base and produced "no cybertaxes and no cybergovernment" — remains a forecast whose record is mixed: states have proven far more able to tax, surveil, and regulate online commerce (and even cryptocurrency) than the book expected.
+Confidence is medium. The cybercash forecast anticipated the broad category of denationalized cryptographic money, and it converges with independent wiki sources on currency competition and digital cash — though Bitcoin's actual design (pseudonymous, built on elliptic-curve signatures and cryptographic hashes, and not gold-denominated) differs materially from the authors' anonymous, prime-number, gold-denominated specification. The broader claim — that the cybereconomy would by now have hollowed out the nation-state's tax base and produced "no cybertaxes and no cybergovernment" — also has a mixed record: states have proven far more able to tax, surveil, and regulate online commerce (and even cryptocurrency) than the book expected.
 
 ## See Also
 

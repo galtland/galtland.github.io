@@ -3,11 +3,11 @@ title: "Oppenheimer On Conquest"
 volatility: warm
 category: concept
 created: 2026-06-07
-updated: 2026-11-23
-verified: 2026-07-16
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [franz-oppenheimer, conquest-theory, state, political-means, economic-means, exploitation]
 aliases: [Oppenheimer conquest thesis, conquest origin of the state, state by conquest]
-confidence: high
+confidence: medium
 summary: "Oppenheimer's conquest thesis holds that the state originates not in a social contract but in conquest: a victorious group stabilizes permanent domination over a defeated one, keeping the conquered alive and productive because recurring tribute outvalues one-time plunder. The class state is force made into a durable institution of extraction, refined through stages by law, administration, and fiscal regularity without changing its moral species. Its second pillar is the distinction between the economic means (production and voluntary exchange) and the political means (the unrequited appropriation of others' labor). Because it breaks the contractarian myth at the root, the account was taken up by Nock, Rothbard, and Hoppe even though Oppenheimer himself was a social-democratic reformer, not a libertarian; it converges with Tilly's non-libertarian war-making sociology."
 short: "Oppenheimer's thesis: the state originates in conquest, not contract — a permanent institution of the political means (appropriating others' labor), not the economic means of production."
 ---
@@ -38,7 +38,7 @@ Oppenheimer was a German sociologist and social-democratic reformer, not a Rothb
 
 ## Where It Is Contested
 
-The conquest thesis is a strong causal claim, and it is not the only story. Social-contract theorists read the same institutions as the negotiated product of consent; some historical sociologists allow defensive, voluntary, or trade-driven origins for particular polities alongside conquest ones; and even sympathetic readers note that "conquest" does not by itself settle what a *just* origin would look like — it is a genealogy, not yet an ethics. The wiki treats Oppenheimer's account as the strongest available *origin* story for the class state and the source of its political/economic-means vocabulary, while leaving the normative conclusion to the natural-rights and consequentialist arguments elsewhere in the corpus. Confidence is high on the historical pattern, medium on any claim that conquest is the *sole* road to every state.
+The conquest thesis is a strong causal claim, and it is not the only story. Social-contract theorists read the same institutions as the negotiated product of consent; some historical sociologists allow defensive, voluntary, or trade-driven origins for particular polities alongside conquest ones; and even sympathetic readers note that "conquest" does not by itself settle what a *just* origin would look like — it is a genealogy, not yet an ethics. Oppenheimer's treatise supplies the conquest genealogy and the political/economic-means vocabulary adopted by Nock, Rothbard, and Hoppe, while leaving the normative conclusion to the natural-rights and consequentialist arguments elsewhere in the corpus. Because this article draws on Oppenheimer's own contested thesis rather than independent comparative historical scholarship, confidence on the historical origin claim is medium.
 
 ## See Also
 

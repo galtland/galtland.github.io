@@ -3,8 +3,8 @@ title: "The Sovereign Individual"
 volatility: cold
 category: reference
 created: 2026-06-09
-updated: 2026-11-23
-verified: 2026-06-26
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [james-dale-davidson, william-rees-mogg, sovereign-individual, information-age, megapolitics, cybereconomy, digital-money, jurisdictional-competition, nation-state, cypherpunk, commercially-published, non-libertarian]
 aliases: [The Sovereign Individual, Mastering the Transition to the Information Age, Sovereign Individual, the sovereign individual thesis]
 confidence: medium
@@ -14,7 +14,7 @@ short: "Davidson and Rees-Mogg's 1997 forecast: the information age erodes the n
 
 # The Sovereign Individual
 
-> [[the-sovereign-individual|The Sovereign Individual]] is [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|Lord William Rees-Mogg]]'s 1997 book (subtitle *Mastering the Transition to the Information Age*). Its thesis is that information technology lowers the returns to organized violence, which dissolves the nation-state's monopoly on taxation and protection, pushes economic activity into a borderless [[the-cybereconomy|cybereconomy]] settled in encrypted digital money, and gives rise to a denationalized "Sovereign Individual" who can choose among governments competing for citizens like firms competing for customers.
+> [[the-sovereign-individual|The Sovereign Individual]] is [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|Lord William Rees-Mogg]]'s 1997 book (1999 Touchstone edition subtitled *Mastering the Transition to the Information Age*). Its thesis is that information technology lowers the returns to organized violence, which dissolves the nation-state's monopoly on taxation and protection, pushes economic activity into a borderless [[the-cybereconomy|cybereconomy]] settled in encrypted digital money, and gives rise to a denationalized "Sovereign Individual" who can choose among governments competing for citizens like firms competing for customers.
 
 ## The Core Argument
 
@@ -53,7 +53,7 @@ This is an external, popularly-published forecast, not a libertarian treatise, a
 
 ## Limits
 
-Confidence is medium: the book can be summarized faithfully and directly from the full text, but its megapolitical theory of history is a sweeping interpretive thesis rather than settled scholarship, and its forecasts are predictions whose record is mixed — vindicated on encrypted digital money and capital mobility, far less so on the wholesale collapse of the nation-state by the 2020s. The wiki should treat it as an important and prescient argument, not as established fact.
+Confidence is medium: the book can be summarized faithfully and directly from the full text, but its megapolitical theory of history is a sweeping interpretive thesis rather than settled scholarship, and its forecasts have a mixed record — directionally prescient on capital mobility and denationalized cryptocurrency (though Bitcoin is pseudonymous, elliptic-curve-and-hash-based, and non-gold-denominated rather than the anonymous, prime-number, gold-denominated cybercash they sketched), and far less so on the wholesale collapse of the nation-state by the 2020s. The wiki should treat it as an important and prescient argument, not as established fact.
 
 ## See Also
 

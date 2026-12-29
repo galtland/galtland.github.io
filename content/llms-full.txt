@@ -82,7 +82,7 @@ Agorism is the strategy half of the libertarian question — not *what* a free s
 
 ## Counter-economics as the means
 
-Konkin's wager is that the free society is reached by *doing* it, not by winning elections or converting a majority first. The **counter-economy** is the sum of all peaceful market activity the state forbids, taxes, or regulates — black markets, grey markets, untaxed work, smuggling, and any exchange conducted outside the state's permission. Agorists are simply counter-economists who have added the libertarian consciousness that what they are doing is right. The manifesto's structure makes the order of operations explicit: statism is the condition, agorism the goal, counter-economics the means, and revolution the cumulative result of the means scaling up.
+Konkin's wager is that the free society is reached by *doing* it, not by winning elections or converting a majority first. **Counter-economic activity**, in his definition, is "human actions that evade, avoid, and defy the State" — black markets, grey markets, untaxed work, smuggling, and any peaceful exchange conducted outside state compliance or permission. Ordinary taxed or regulated trade that complies with the state is *not* counter-economic. Agorists are simply counter-economists who have added the libertarian consciousness that what they are doing is right. The manifesto's structure makes the order of operations explicit: statism is the condition, agorism the goal, counter-economics the means, and revolution the cumulative result of the means scaling up.
 
 > Slowly but steadily we will move to the free society, turning more counter-economists on to libertarianism and more libertarians on to counter-economics, finally integrating theory and practice.
 >
@@ -3554,21 +3554,21 @@ Category: concept
 
 ## Surveillance by intermediary
 
-The regime has three layers. **Know-your-customer (KYC)** rules require every regulated financial institution to tie each account to a verified legal identity, abolishing the anonymous account. **Anti-money-laundering and counter-terrorist-financing (AML/CTF)** rules then deputize those institutions as watchers: they must monitor transactions, file suspicious-activity and currency-transaction reports, and — under the *travel rule* — pass identifying information along with transfers. The **Financial Action Task Force (FATF)**, an intergovernmental body, writes the recommendations that harmonize these rules worldwide and grades countries on compliance, so the standard propagates without any single legislature enacting it.
+The regime has three layers. **Know-your-customer (KYC)** rules require regulated banks and exchanges to tie accounts to verified identities, eliminating anonymous accounts. **Anti-money-laundering (AML)** monitoring and **travel rules** deputize those intermediaries as watchers, extending transaction reporting requirements to bank transfers and cryptocurrency exchanges alike. **Automatic cross-border information sharing** and international regulatory coordination carry that surveillance across jurisdictions.
 
-The elegance, from the state's side, is that it needs no warrant and no direct search. The intermediary reports *by default*, and the citizen who wants to transact through the formal system has already consented to being watched as the price of entry. Financial privacy, historically the norm, is thereby redefined as a red flag: the desire to transact unmonitored is treated as presumptive evidence of wrongdoing.
+The advantage, from the state's side, is that it needs no direct search of the individual. The intermediary monitors and reports *by default*, and anyone transacting through regulated payment rails submits to observation as the price of access — a sharp departure from physical cash, which Peter Van Valkenburgh argues in [[your-secret-right-to-cash|Your Secret Right to Cash]] quietly protected private, uncensorable payment before electronic intermediaries displaced it.
 
 ## Chokepoints and debanking
 
-Because the regime runs through intermediaries, whoever controls the intermediaries controls access to the money. The on- and off-ramps between the banking system and the wider economy are **chokepoints**, and a chokepoint that can report can also refuse. This is the mechanism behind *debanking* and financial deplatforming: a person, business, or cause can be cut off from payment rails not by a court judgment but by a bank's risk decision, a processor's terms of service, or informal regulatory pressure on the intermediary. It is the [[political-means-and-economic-means|political means]] applied to money — control exercised through the gatekeeper rather than the gate — and the reason [[censorship-resistance|censorship resistance]] is a monetary property and not only a communications one.
+Because the regime runs through intermediaries, whoever controls the intermediaries controls access to the money. The on- and off-ramps between the banking system and the wider economy are **chokepoints**, and a chokepoint that can report can also refuse. Authorities can freeze accounts, block specific payments, or cut disfavored individuals and businesses off from financial access through regulated gatekeepers rather than waiting on a court judgment. It is the [[political-means-and-economic-means|political means]] applied to money — control exercised through the gatekeeper rather than the gate — and the reason [[censorship-resistance|censorship resistance]] is a monetary property and not only a communications one.
 
 ## CBDCs as the culmination
 
-A [[hillebrand-on-cbdcs|central-bank digital currency]] would fold all three layers into the money itself. Where today's surveillance is assembled from reports filed by many private intermediaries, a retail CBDC issued as a direct central-bank liability could give the issuer a single, real-time view of balances and payments — and, if it carried programmable rules (expiry dates, category restrictions, holding caps, identity gating), the power to *shape* spending, not merely observe it. That is why the wiki treats the CBDC debate as the sharp edge of financial surveillance: it is the point at which monitoring and control stop being two systems and become one.
+A [[hillebrand-on-cbdcs|central-bank digital currency]] would fold all three layers into the money itself. Where today's surveillance passes through private banks and exchanges, [[max-hillebrand|Hillebrand]] argues in [[praxeology-of-privacy|The Praxeology of Privacy]] that a retail CBDC issued as a direct central-bank liability would remove that buffer, giving the monetary authority a single view of balances and payments — and, with programmable rules, the power to *shape* spending, not merely observe it. That is why the CBDC debate sits at the sharp edge of financial surveillance: monitoring and control stop being two systems and become one.
 
 ## The counter: fungibility and self-custody
 
-The technical answer to financial surveillance is money that removes the reporting intermediary. [[self-custody|Self-custody]] takes the balance out of the deputized bank; [[fungibility|fungibility]] — the interchangeability that a transparent ledger erodes and privacy technology restores — is what keeps a monitored history from following a coin. [[monero|Monero]] makes untraceability the default, and [[coinjoin|CoinJoin]] composes privacy over [[bitcoin|Bitcoin]]'s pseudonymous base. Physical cash is the same principle in analog form, which is why proposals to cap or retire it belong to the same story. None of these abolishes the state's interest in watching money; they raise the cost of watching and restore the default the regime reversed.
+The technical answer to financial surveillance is money that removes the reporting intermediary. [[self-custody|Self-custody]] takes the balance out of the deputized bank or KYC exchange; [[fungibility|fungibility]] — the interchangeability that a transparent ledger erodes and privacy technology restores — is what keeps a monitored history from following a coin. [[monero|Monero]] builds on the untraceable CryptoNote design to make privacy the default, and [[coinjoin|CoinJoin]] composes privacy over [[bitcoin|Bitcoin]]'s pseudonymous base. Physical cash embodies the same principle in analog form. None of these abolishes the state's interest in watching money; they raise the cost of observation and restore the default the intermediary regime reversed.
 
 ## Place in This Wiki
 
@@ -3586,6 +3586,13 @@ Financial surveillance is where the wiki's [[privacy-and-cryptography|privacy]] 
 - [[privacy-and-cryptography|Privacy and Cryptography]] - the hub this regime is the adversary of
 - [[flag-theory|Flag Theory]] - automatic tax-information exchange, which industry writers say ended the opaque perpetual traveler
 - [[cypherpunks-freedom-and-the-future-of-the-internet|Cypherpunks: Freedom and the Future of the Internet]] - the 2012 conversation among Assange, Appelbaum, Müller-Maguhn and Zimmermann
+
+## Sources
+
+- [The Praxeology of Privacy (Full Text)](https://towardsliberty.com/pop) - Hillebrand on KYC/AML monitoring, travel rules, automatic cross-border information sharing, account freezes, CBDCs as direct central-bank control, CoinJoin, and regulatory pressure on privacy coins
+- [Your Secret Right to Cash (Full Text)](https://www.cypherpunkbooks.com/book/your-secret-right-to-cash) - Van Valkenburgh on physical cash as private, uncensorable payment versus surveillance through electronic payment intermediaries
+- [Bitcoin Is Not Freedom: The Delusion of Digital Escape](https://mises.org/mises-wire/bitcoin-not-freedom-delusion-digital-escape) - Soleimani on KYC exchanges and custodial chokepoints
+- [CryptoNote v2.0 Whitepaper](https://cryptonote.org/whitepaper.pdf) - untraceable, unlinkable transaction design underlying Monero
 
 ---
 
@@ -6841,7 +6848,7 @@ The libertarian use of natural law is the endpoint of a long argument. This wiki
 
 **[[samuel-pufendorf|Pufendorf]] — sociality.** [[the-whole-duty-of-man|The Whole Duty of Man According to the Law of Nature]] (1673) is the systematizer between Grotius and Locke. Pufendorf grounds the *interpersonal* law of nature in one principle of human **sociality** — in Tooke's English, "every man ought, as much as in him lies, to preserve and promote Society" — derived from man's neediness and his capacity to harm, and deduces the rest of the scheme from it: duties toward other men come from sociality "primarily and directly", those toward God are "indirectly deduc'd from thence", and those a man owes himself "arise jointly from Religion, and from the Necessity of Society". Nothing is left standing on a separate foundation — every other precept, he says, is a consequence of this one universal law. But the derivation and the *obligation* come apart: Pufendorf is explicit that for these dictates of reason to bind as laws at all, "it must necessarily be presuppos'd, that there is a God, who governs all Things by his Providence, and that He has enjoyn'd us Mortals, to observe these Dictates of our Reason as Laws" — two requirements, not one — without which we might follow them for their utility as we follow a physician's advice, but not as law. So sociality supplies the content and God the obligatory force. This roots the substance of natural law in man's social nature rather than in contested metaphysics, and it is the deductive apparatus Locke read.
 
-**The School of Salamanca — the scholastic bridge.** Between Aquinas and [[john-locke|Locke]] stand the sixteenth-century Spanish scholastics mapped in [[school-of-salamanca|School of Salamanca]]. Vitoria carried Thomist natural law into the law of nations, while Suárez and Mariana developed consent and resistance theory — on Rothbard's account Suárez held that political power "by natural and divine law devolves solely on the people as a whole", and Mariana that subjects transferring power "from a state of nature to the king" reserved rights to themselves — anticipating Locke by decades. The same school, in [[murray-n-rothbard|Rothbard]]'s reading, were also proto-Austrian economists, tying natural law to subjective value and sound money.
+**The School of Salamanca — the scholastic bridge.** Between Aquinas and [[john-locke|Locke]] stand the sixteenth-century Spanish scholastics mapped in [[school-of-salamanca|School of Salamanca]]. Vitoria carried Thomist natural law into the law of nations, while Suárez and Mariana developed consent and resistance theory — though [[murray-n-rothbard|Rothbard]] draws a sharp line between them. On Rothbard's account, Suárez held that political power "by natural and divine law devolves solely on the people as a whole" yet still allowed the people to ratify usurpation after the fact, whereas Mariana held that in transferring power "from a state of nature to the king" the people reserved vital rights and could reclaim sovereignty; accordingly, Rothbard stresses that "it was Mariana, rather than Suarez, who might be called the forebear of John Locke's theory of popular consent". The same school, in Rothbard's reading, were also proto-Austrian economists, tying natural law to subjective value and sound money.
 
 **[[john-locke|Locke]] — natural rights.** The [[the-second-treatise-of-government|Second Treatise of Government]] (1689) is the hinge between natural law and modern liberty. The state of nature "has a law of nature to govern it... and reason, which is that law, teaches all mankind, who will but consult it, that being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions...". Property arises pre-politically: "every man has a property in his own person", and by mixing his labour with the world he makes things his own. Government exists by consent to protect these rights, and forfeits its authority when it invades them — the right of revolution.
 
@@ -6911,6 +6918,10 @@ The tradition is contested. **Hume's is/ought gap** challenges any inference fro
 - [The Declaration of Independence (Full Text)](https://www.gutenberg.org/ebooks/1) - the 1776 statement of unalienable rights, consent, and revolution
 - [Paine, Rights of Man (Full Text)](https://www.gutenberg.org/ebooks/3742) - natural rights vs. Burke; no generation binds the next
 - [The Law (Full Text Aggregate)](https://mises.org/online-book/law) - Consolidated full-text ingest of Mises Institute's online edition of The Law, aggregated from 1 reading-order pages
+- [Mises, Liberalism: In the Classical Tradition (Full Text)](https://cdn.mises.org/Liberalism%20In%20the%20Classical%20Tradition.epub) - utilitarian, consequentialist defense of liberty rejecting natural-rights foundations
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Part I on natural law and the reconstruction of self-ownership and property rights
+- [Hoppe, Democracy: The God That Failed (Full Text)](https://archive.org/details/democracy-the-god-that-failed-hans-hermann-hoppe) - "natural order" as a stateless private-law society ordered by property and contract
+- [Hoppe, The Economics and Ethics of Private Property (Full Text)](https://cdn.mises.org/Economics%20and%20Ethics%20of%20Private%20Property%20Studies%20in%20Political%20Economy%20and%20Philosophy_3.epub) - argumentation ethics as an a priori alternative to natural-rights intuition
 
 ---
 
@@ -7691,7 +7702,7 @@ Oppenheimer was a German sociologist and social-democratic reformer, not a Rothb
 
 ## Where It Is Contested
 
-The conquest thesis is a strong causal claim, and it is not the only story. Social-contract theorists read the same institutions as the negotiated product of consent; some historical sociologists allow defensive, voluntary, or trade-driven origins for particular polities alongside conquest ones; and even sympathetic readers note that "conquest" does not by itself settle what a *just* origin would look like — it is a genealogy, not yet an ethics. The wiki treats Oppenheimer's account as the strongest available *origin* story for the class state and the source of its political/economic-means vocabulary, while leaving the normative conclusion to the natural-rights and consequentialist arguments elsewhere in the corpus. Confidence is high on the historical pattern, medium on any claim that conquest is the *sole* road to every state.
+The conquest thesis is a strong causal claim, and it is not the only story. Social-contract theorists read the same institutions as the negotiated product of consent; some historical sociologists allow defensive, voluntary, or trade-driven origins for particular polities alongside conquest ones; and even sympathetic readers note that "conquest" does not by itself settle what a *just* origin would look like — it is a genealogy, not yet an ethics. Oppenheimer's treatise supplies the conquest genealogy and the political/economic-means vocabulary adopted by Nock, Rothbard, and Hoppe, while leaving the normative conclusion to the natural-rights and consequentialist arguments elsewhere in the corpus. Because this article draws on Oppenheimer's own contested thesis rather than independent comparative historical scholarship, confidence on the historical origin claim is medium.
 
 ## See Also
 
@@ -9519,7 +9530,7 @@ Category: concept
 >
 > — [[murray-n-rothbard|Rothbard]], [[americas-great-depression|America's Great Depression]], Ch. 1 "The Positive Theory of the Cycle", pp. 10–11.
 
-Rothbard sharpens [[mises-on-credit-expansion|Mises]] on two points. First, the institutional source: "government is inherently inflationary because it has, over the centuries, acquired control over the monetary system… [it] has almost always triggered, encouraged, and directed the inflationary boom" ([[americas-great-depression|AGD]], p. 24). The [[federal-reserve|Federal Reserve]] is the specific American instance — Rothbard's [[americas-great-depression|America's Great Depression]] treats 1921–1929 as an extended Fed-engineered credit inflation whose 1929 collapse was the predictable corrective.
+Rothbard sharpens [[mises-on-credit-expansion|Mises]] on two points. First, the institutional source: "government is an inherently inflationary institution, and consequently has almost always triggered, encouraged, and directed the inflationary boom. Government is inherently inflationary because it has, over the centuries, acquired control over the monetary system" ([[americas-great-depression|AGD]], p. 24). The [[federal-reserve|Federal Reserve]] is the specific American instance — Rothbard's [[americas-great-depression|America's Great Depression]] treats 1921–1929 as an extended Fed-engineered credit inflation whose 1929 collapse was the predictable corrective.
 
 Second, the sectoral signature. Rothbard insists that the boom is concentrated, not diffuse: "Businessmen take their newly acquired funds and bid up the prices of capital and other producers' goods, and this stimulates a shift of investment from the 'lower' (near the consumer) to the 'higher' orders of production (furthest from the consumer)" (p. 11). Capital-goods industries — construction, raw materials, equipment, and other interest-rate-sensitive sectors — "expand much further in the boom, and are hit far more severely in the depression" (p. 9). The point is not that *some* prices rise; it is that the rate cut tilts production toward the longest-duration projects. A sudden response in mortgage rates and home sales is exactly the structural footprint the theory names. See [[austrian-business-cycle-theory|Austrian Business Cycle Theory]] for the full account and [[state-power-and-intervention|State Power and Intervention]] for the wider institutional frame.
 
@@ -10083,7 +10094,7 @@ Category: concept
 
 # Seasteading and Network States
 
-> Seasteading and the network state are two proposals to *build new polities* that compete with the nation-state instead of trying to reform it from within — the constructive edge of the libertarian preference for **exit over voice**. Seasteading (Patri Friedman and the Seasteading Institute) would put permanent settlements on the open ocean, beyond existing sovereignty, where rival *startup societies* could experiment and residents could leave freely. The network state (Balaji Srinivasan) reverses the order: begin as an aligned online community, crowdfund capital and territory, and grow toward diplomatic recognition — *cloud first, land last*. Both are wagers on the same megapolitical bet: that the Information Age is forcing governments to compete for mobile people and capital.
+> Seasteading and the network state are two proposals to *build new polities* that compete with the nation-state instead of trying to reform it from within — the constructive edge of the libertarian preference for **exit over voice**. Seasteading (Patri Friedman and the Seasteading Institute) would open the oceans as a new frontier for modular city-states where rival *startup societies* could experiment and residents could detach and relocate. The network state (Balaji Srinivasan) reverses the order: begin as an aligned online community, crowdfund capital and territory, and grow toward diplomatic recognition — *cloud first, land last*. Both wager on jurisdictional competition: that lowering the barrier to founding new polities can force governments to compete for mobile people and capital.
 
 ## Exit over voice
 
@@ -10091,7 +10102,7 @@ The economist Albert Hirschman distinguished two ways to respond to a failing or
 
 ## Seasteading
 
-Seasteading is Patri Friedman's proposal to "open the oceans as a new frontier," where new city-states could experiment with institutions in international waters beyond the territorial claims of any state. Friedman — grandson of [[milton-friedman|Milton Friedman]] — founded the Seasteading Institute to advance exactly this. The animating idea is *competitive governance*: he treats government as an uncompetitive industry protected by a punishing barrier to entry, since to "start a new government you have to beat an old one" — winning a war, an election, or a revolution — whereas an ocean platform, expensive as it is, lowers that barrier so that rules can be tried, copied, and abandoned the way products are. Because the ocean surface is fluid, whole structures could be detached and floated away, so the cost of leaving a bad jurisdiction falls toward the cost of relocating a modular platform. Ocean location is thus essential to the argument — not romance but *greenfield jurisdiction*, space not already monopolized by an existing sovereign. Peter Thiel, writing alongside Friedman in the same forum, framed the goal in kindred terms as *escaping* politics rather than winning it. Friedman presents seasteading as a proposal — one he concedes is "far from certain to succeed" — whose two great risks he names as the expense and danger of the marine environment and the chance that states will interfere.
+Seasteading is Patri Friedman's proposal to "open the oceans as a new frontier," where new city-states could experiment with institutions outside existing land monopolies. Friedman — grandson of [[milton-friedman|Milton Friedman]] — founded the Seasteading Institute to advance exactly this. The animating idea is *competitive governance*: he treats government as an uncompetitive industry protected by a punishing barrier to entry, since to "start a new government you have to beat an old one" — winning a war, an election, or a revolution — whereas an ocean platform, expensive as it is, lowers that barrier so that rules can be tried, copied, and abandoned the way products are. Because the ocean surface is fluid, whole structures could be detached and floated away, so the cost of leaving a bad jurisdiction falls toward the cost of relocating a modular platform. Ocean location is thus essential to the argument — not romance, and not exemption from maritime law or state power, but *greenfield space* where new polities might be founded without conquering an existing land territory. Peter Thiel, writing alongside Friedman in the same forum, framed the goal in kindred terms as *escaping* politics rather than winning it. Friedman presents seasteading as a proposal — one he concedes is "far from certain to succeed" — whose two great risks he names as the expense and danger of the marine environment and the chance that states will interfere.
 
 ## The network state
 
@@ -10099,7 +10110,7 @@ Balaji Srinivasan's 2022 *The Network State* attacks the same problem from the o
 
 ## The megapolitical case
 
-Both projects rest on the thesis of [[the-sovereign-individual|The Sovereign Individual]] and its account of [[megapolitics|megapolitics]]: that technology sets the returns to violence, and that the microchip and strong cryptography are lowering those returns, eroding the economies of scale that made the large nation-state efficient. As wealth becomes mobile and much of it moves into the [[the-cybereconomy|cybereconomy]], Davidson and Rees-Mogg argue, jurisdictions must compete for it on commercial terms, and governments that once behaved like protection rackets will be forced into the posture of service providers:
+Neither Friedman's essay nor Srinivasan's definitional excerpts cite [[the-sovereign-individual|The Sovereign Individual]] directly, but both converge on the exit and jurisdictional-competition logic Davidson and Rees-Mogg derive from [[megapolitics|megapolitics]]: that technology sets the returns to violence, and that the microchip and strong cryptography are lowering those returns, eroding the economies of scale that made the large nation-state efficient. As wealth becomes mobile and much of it moves into the [[the-cybereconomy|cybereconomy]], Davidson and Rees-Mogg argue, jurisdictions must compete for it on commercial terms, and governments that once behaved like protection rackets will be forced into the posture of service providers:
 
 > Governments will ultimately have little choice but to treat populations in territories they serve more like customers, and less in the way that organized criminals treat the victims of a shakedown racket.
 >
@@ -10114,7 +10125,7 @@ In the texts themselves, both are put forward as programs to be built rather tha
 ## See Also
 
 - [[jurisdictional-competition|Jurisdictional Competition]] - the market-for-governance pressure both projects try to create
-- [[the-sovereign-individual|The Sovereign Individual]] - the book whose forecast of jurisdictional competition underwrites both
+- [[the-sovereign-individual|The Sovereign Individual]] - the book whose forecast of jurisdictional competition parallels both projects
 - [[megapolitics|Megapolitics]] - technology and the returns to violence, the deep driver behind the thesis
 - [[the-cybereconomy|The Cybereconomy]] - the mobile, online wealth that forces jurisdictions to compete
 - [[crypto-anarchy|Crypto Anarchy]] - the parallel-economy wing of the exit tradition the network state builds on
@@ -10211,7 +10222,7 @@ The custody gap is the strongest empirical point in the critique of crypto's pol
 
 - [[bitcoin|Bitcoin]] - the bearer asset that can be held with or without a custodian
 - [[censorship-resistance|Censorship Resistance]] - the property that holds only for self-custodied coins
-- [[hard-money|Hard Money]] - the sound-money property likewise conditional on holding one's own keys
+- [[hard-money|Hard Money]] - resistance to supply expansion — a protocol property distinct from custody-dependent censorship resistance
 - [[trusted-third-parties-as-security-holes|Trusted Third Parties Are Security Holes]] - the custodian that self-custody removes
 - [[byzantine-generals-and-double-spending|The Byzantine Generals Problem and Double-Spending]] - the consensus that lets a coin exist without an issuer to custody it
 - [[digital-cash-history|Digital Cash History]] - the custodial designs whose single points of failure Bitcoin made avoidable
@@ -11356,7 +11367,7 @@ Writing in 1997, the authors explicitly framed this as the fulfillment of [[frie
 
 The cybereconomy forecast sits squarely alongside the [[cypherpunk|cypherpunk]] program: it shares with [[crypto-anarchy|crypto anarchy]] the premise that strong cryptography opens zones of exchange that states cannot surveil, tax, or censor. Where [[timothy-c-may|Tim May]] reasons from the cryptographer's primitives outward, Davidson and Rees-Mogg reason from the investor's and historian's view of capital mobility inward, and arrive at the same place.
 
-Confidence is medium. The cybercash prediction was substantially vindicated by the later emergence of cryptocurrency, and it is corroborated by independent wiki sources on currency competition and digital cash. But the broader claim — that the cybereconomy would by now have hollowed out the nation-state's tax base and produced "no cybertaxes and no cybergovernment" — remains a forecast whose record is mixed: states have proven far more able to tax, surveil, and regulate online commerce (and even cryptocurrency) than the book expected.
+Confidence is medium. The cybercash forecast anticipated the broad category of denationalized cryptographic money, and it converges with independent wiki sources on currency competition and digital cash — though Bitcoin's actual design (pseudonymous, built on elliptic-curve signatures and cryptographic hashes, and not gold-denominated) differs materially from the authors' anonymous, prime-number, gold-denominated specification. The broader claim — that the cybereconomy would by now have hollowed out the nation-state's tax base and produced "no cybertaxes and no cybergovernment" — also has a mixed record: states have proven far more able to tax, surveil, and regulate online commerce (and even cryptocurrency) than the book expected.
 
 ## See Also
 
@@ -20774,7 +20785,7 @@ Category: reference
 
 # The Sovereign Individual
 
-> [[the-sovereign-individual|The Sovereign Individual]] is [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|Lord William Rees-Mogg]]'s 1997 book (subtitle *Mastering the Transition to the Information Age*). Its thesis is that information technology lowers the returns to organized violence, which dissolves the nation-state's monopoly on taxation and protection, pushes economic activity into a borderless [[the-cybereconomy|cybereconomy]] settled in encrypted digital money, and gives rise to a denationalized "Sovereign Individual" who can choose among governments competing for citizens like firms competing for customers.
+> [[the-sovereign-individual|The Sovereign Individual]] is [[james-dale-davidson|James Dale Davidson]] and [[william-rees-mogg|Lord William Rees-Mogg]]'s 1997 book (1999 Touchstone edition subtitled *Mastering the Transition to the Information Age*). Its thesis is that information technology lowers the returns to organized violence, which dissolves the nation-state's monopoly on taxation and protection, pushes economic activity into a borderless [[the-cybereconomy|cybereconomy]] settled in encrypted digital money, and gives rise to a denationalized "Sovereign Individual" who can choose among governments competing for citizens like firms competing for customers.
 
 ## The Core Argument
 
@@ -20813,7 +20824,7 @@ This is an external, popularly-published forecast, not a libertarian treatise, a
 
 ## Limits
 
-Confidence is medium: the book can be summarized faithfully and directly from the full text, but its megapolitical theory of history is a sweeping interpretive thesis rather than settled scholarship, and its forecasts are predictions whose record is mixed — vindicated on encrypted digital money and capital mobility, far less so on the wholesale collapse of the nation-state by the 2020s. The wiki should treat it as an important and prescient argument, not as established fact.
+Confidence is medium: the book can be summarized faithfully and directly from the full text, but its megapolitical theory of history is a sweeping interpretive thesis rather than settled scholarship, and its forecasts have a mixed record — directionally prescient on capital mobility and denationalized cryptocurrency (though Bitcoin is pseudonymous, elliptic-curve-and-hash-based, and non-gold-denominated rather than the anonymous, prime-number, gold-denominated cybercash they sketched), and far less so on the wholesale collapse of the nation-state by the 2020s. The wiki should treat it as an important and prescient argument, not as established fact.
 
 ## See Also
 
@@ -23723,13 +23734,22 @@ New to this hub? Read these five, in order:
 ## Sources
 
 - [Aristotle, Nicomachean Ethics (Full Text)](https://www.gutenberg.org/ebooks/8438) - natural vs legal justice in Book V
+- [Aristotle, Politics (Full Text)](https://www.gutenberg.org/ebooks/6762) - Book I, human nature, the polis, and the natural-slavery doctrine rejected by libertarians
 - [Cicero, De Legibus (Full Text)](https://topostext.org/work/752) - the Stoic natural-law formula carried into Roman law
+- [Cicero, De Re Publica (Full Text)](https://www.gutenberg.org/ebooks/54161) - Book III, true law as right reason in agreement with nature
 - [Aquinas, Summa Theologica — Treatise on Law (Full Text)](https://www.newadvent.org/summa/2090.htm) - the systematic ordering of law and natural law
+- [Rothbard, Economic Thought Before Adam Smith (Full Text)](https://cdn.mises.org/Austrian%20Perspective%20on%20the%20History%20of%20Economic%20Thought_1.epub) - Ch. 4, the School of Salamanca as natural-rights theorists and proto-Austrian economists
 - [Grotius, The Rights of War and Peace (1738 Morrice/Barbeyrac Translation, Full Text)](https://oll.libertyfund.org/titles/grotius-the-rights-of-war-and-peace-2005-ed-3-vols) - the Preliminary Discourse, where the *etiamsi daremus* formula appears at §XI
 - [Grotius, The Rights of War and Peace (Full Text)](https://www.gutenberg.org/ebooks/46564) - natural law grounded in human nature and sociability; Campbell translation, abridged
-- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - pre-political rights, consent, and the right of revolution
-- [Spooner, Natural Law; or the Science of Justice (Full Text)](https://en.wikisource.org/wiki/Natural_Law;_or_The_Science_of_Justice) - natural law as a science, turned against legislation
 - [Pufendorf, The Whole Duty of Man According to the Law of Nature (Full Text)](https://oll.libertyfund.org/titles/tooke-the-whole-duty-of-man-according-to-the-law-of-nature-1673-2003) - duties derived from human sociality
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - pre-political rights, consent, and the right of revolution
+- [Paine, Rights of Man (Full Text)](https://www.gutenberg.org/ebooks/3742) - revolutionary popularization of natural rights
+- [Bastiat, The Law (Full Text)](https://mises.org/online-book/law) - natural rights to person, liberty, and property against legal plunder
+- [Molinari, The Production of Security (Full Text)](https://cdn.mises.org/The%20Production%20of%20Security_3.pdf) - critique of the state monopoly on security
+- [Spooner, Natural Law; or the Science of Justice (Full Text)](https://en.wikisource.org/wiki/Natural_Law;_or_The_Science_of_Justice) - natural law as a science, turned against legislation
+- [Mises, Liberalism: In the Classical Tradition (Full Text)](https://cdn.mises.org/Liberalism%20In%20the%20Classical%20Tradition.epub) - consequentialist, utilitarian defense of liberty declining natural-rights foundations
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - modern libertarian ethics reconstructed on natural law, self-ownership, and nonaggression
+- [Liberatus & Távora, Os Fundamentos Objetivos da Justiça (Full Text)](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - 2026 deductive treatise rebuilding justice from reflexive consciousness and departing from Rothbard on four doctrines
 
 ---
 

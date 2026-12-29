@@ -3,8 +3,8 @@ title: "Natural Law"
 volatility: cold
 category: topic
 created: 2026-07-15
-updated: 2026-08-13
-verified: 2026-07-15
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [natural-law, natural-rights, natural-order, classical-canon, self-ownership, aristotle, cicero, aquinas, grotius, locke, spooner, rothbard]
 aliases: [natural law, natural rights, natural law tradition, natural law canon]
 confidence: medium
@@ -75,10 +75,19 @@ New to this hub? Read these five, in order:
 ## Sources
 
 - [Aristotle, Nicomachean Ethics (Full Text)](https://www.gutenberg.org/ebooks/8438) - natural vs legal justice in Book V
+- [Aristotle, Politics (Full Text)](https://www.gutenberg.org/ebooks/6762) - Book I, human nature, the polis, and the natural-slavery doctrine rejected by libertarians
 - [Cicero, De Legibus (Full Text)](https://topostext.org/work/752) - the Stoic natural-law formula carried into Roman law
+- [Cicero, De Re Publica (Full Text)](https://www.gutenberg.org/ebooks/54161) - Book III, true law as right reason in agreement with nature
 - [Aquinas, Summa Theologica — Treatise on Law (Full Text)](https://www.newadvent.org/summa/2090.htm) - the systematic ordering of law and natural law
+- [Rothbard, Economic Thought Before Adam Smith (Full Text)](https://cdn.mises.org/Austrian%20Perspective%20on%20the%20History%20of%20Economic%20Thought_1.epub) - Ch. 4, the School of Salamanca as natural-rights theorists and proto-Austrian economists
 - [Grotius, The Rights of War and Peace (1738 Morrice/Barbeyrac Translation, Full Text)](https://oll.libertyfund.org/titles/grotius-the-rights-of-war-and-peace-2005-ed-3-vols) - the Preliminary Discourse, where the *etiamsi daremus* formula appears at §XI
 - [Grotius, The Rights of War and Peace (Full Text)](https://www.gutenberg.org/ebooks/46564) - natural law grounded in human nature and sociability; Campbell translation, abridged
-- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - pre-political rights, consent, and the right of revolution
-- [Spooner, Natural Law; or the Science of Justice (Full Text)](https://en.wikisource.org/wiki/Natural_Law;_or_The_Science_of_Justice) - natural law as a science, turned against legislation
 - [Pufendorf, The Whole Duty of Man According to the Law of Nature (Full Text)](https://oll.libertyfund.org/titles/tooke-the-whole-duty-of-man-according-to-the-law-of-nature-1673-2003) - duties derived from human sociality
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - pre-political rights, consent, and the right of revolution
+- [Paine, Rights of Man (Full Text)](https://www.gutenberg.org/ebooks/3742) - revolutionary popularization of natural rights
+- [Bastiat, The Law (Full Text)](https://mises.org/online-book/law) - natural rights to person, liberty, and property against legal plunder
+- [Molinari, The Production of Security (Full Text)](https://cdn.mises.org/The%20Production%20of%20Security_3.pdf) - critique of the state monopoly on security
+- [Spooner, Natural Law; or the Science of Justice (Full Text)](https://en.wikisource.org/wiki/Natural_Law;_or_The_Science_of_Justice) - natural law as a science, turned against legislation
+- [Mises, Liberalism: In the Classical Tradition (Full Text)](https://cdn.mises.org/Liberalism%20In%20the%20Classical%20Tradition.epub) - consequentialist, utilitarian defense of liberty declining natural-rights foundations
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - modern libertarian ethics reconstructed on natural law, self-ownership, and nonaggression
+- [Liberatus & Távora, Os Fundamentos Objetivos da Justiça (Full Text)](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - 2026 deductive treatise rebuilding justice from reflexive consciousness and departing from Rothbard on four doctrines

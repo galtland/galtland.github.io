@@ -4,18 +4,18 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-07-03
-updated: 2026-11-23
-verified: 2026-07-03
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [seasteading, network-state, patri-friedman, balaji-srinivasan, jurisdictional-competition, exit, startup-societies, sovereign-individual, charter-cities, governance]
 aliases: [Seasteading, network state, network states, The Network State, startup societies, charter cities, exit over voice, Patri Friedman, Balaji Srinivasan]
 short: "Two proposals for polities competing with the nation-state: ocean settlements and online communities that crowdfund territory and seek recognition as network states — 'exit' made concrete."
-summary: "Seasteading and the network state both try to turn the libertarian principle of exit, leaving a bad jurisdiction rather than reforming it, into new competing polities. Seasteading, championed by Patri Friedman, proposes permanent ocean settlements beyond territorial claims where startup societies experiment with governance and recombine freely, bringing market discipline to government. The network state, from Balaji Srinivasan, inverts the sequence: build an aligned online community into a crowdfunded network with real economic power, acquire territory piecemeal, and win diplomatic recognition, cloud first, land last. Both rest on The Sovereign Individual's thesis that mobile capital forces jurisdictions to compete, and both remain prospective, with critics citing the state's monopoly on force and elite-only access to exit."
+summary: "Seasteading and the network state both try to turn the libertarian principle of exit, leaving a bad jurisdiction rather than reforming it, into new competing polities. Seasteading, championed by Patri Friedman, proposes permanent ocean settlements where startup societies experiment with governance and recombine freely, bringing market discipline to government. The network state, from Balaji Srinivasan, inverts the sequence: build an aligned online community into a crowdfunded network with real economic power, acquire territory piecemeal, and win diplomatic recognition, cloud first, land last. Both converge on the exit and jurisdictional-competition reasoning argued in The Sovereign Individual, and both remain prospective, with critics citing maritime law, the state's monopoly on force, and elite-only access to exit."
 confidence: medium
 ---
 
 # Seasteading and Network States
 
-> Seasteading and the network state are two proposals to *build new polities* that compete with the nation-state instead of trying to reform it from within — the constructive edge of the libertarian preference for **exit over voice**. Seasteading (Patri Friedman and the Seasteading Institute) would put permanent settlements on the open ocean, beyond existing sovereignty, where rival *startup societies* could experiment and residents could leave freely. The network state (Balaji Srinivasan) reverses the order: begin as an aligned online community, crowdfund capital and territory, and grow toward diplomatic recognition — *cloud first, land last*. Both are wagers on the same megapolitical bet: that the Information Age is forcing governments to compete for mobile people and capital.
+> Seasteading and the network state are two proposals to *build new polities* that compete with the nation-state instead of trying to reform it from within — the constructive edge of the libertarian preference for **exit over voice**. Seasteading (Patri Friedman and the Seasteading Institute) would open the oceans as a new frontier for modular city-states where rival *startup societies* could experiment and residents could detach and relocate. The network state (Balaji Srinivasan) reverses the order: begin as an aligned online community, crowdfund capital and territory, and grow toward diplomatic recognition — *cloud first, land last*. Both wager on jurisdictional competition: that lowering the barrier to founding new polities can force governments to compete for mobile people and capital.
 
 ## Exit over voice
 
@@ -23,7 +23,7 @@ The economist Albert Hirschman distinguished two ways to respond to a failing or
 
 ## Seasteading
 
-Seasteading is Patri Friedman's proposal to "open the oceans as a new frontier," where new city-states could experiment with institutions in international waters beyond the territorial claims of any state. Friedman — grandson of [[milton-friedman|Milton Friedman]] — founded the Seasteading Institute to advance exactly this. The animating idea is *competitive governance*: he treats government as an uncompetitive industry protected by a punishing barrier to entry, since to "start a new government you have to beat an old one" — winning a war, an election, or a revolution — whereas an ocean platform, expensive as it is, lowers that barrier so that rules can be tried, copied, and abandoned the way products are. Because the ocean surface is fluid, whole structures could be detached and floated away, so the cost of leaving a bad jurisdiction falls toward the cost of relocating a modular platform. Ocean location is thus essential to the argument — not romance but *greenfield jurisdiction*, space not already monopolized by an existing sovereign. Peter Thiel, writing alongside Friedman in the same forum, framed the goal in kindred terms as *escaping* politics rather than winning it. Friedman presents seasteading as a proposal — one he concedes is "far from certain to succeed" — whose two great risks he names as the expense and danger of the marine environment and the chance that states will interfere.
+Seasteading is Patri Friedman's proposal to "open the oceans as a new frontier," where new city-states could experiment with institutions outside existing land monopolies. Friedman — grandson of [[milton-friedman|Milton Friedman]] — founded the Seasteading Institute to advance exactly this. The animating idea is *competitive governance*: he treats government as an uncompetitive industry protected by a punishing barrier to entry, since to "start a new government you have to beat an old one" — winning a war, an election, or a revolution — whereas an ocean platform, expensive as it is, lowers that barrier so that rules can be tried, copied, and abandoned the way products are. Because the ocean surface is fluid, whole structures could be detached and floated away, so the cost of leaving a bad jurisdiction falls toward the cost of relocating a modular platform. Ocean location is thus essential to the argument — not romance, and not exemption from maritime law or state power, but *greenfield space* where new polities might be founded without conquering an existing land territory. Peter Thiel, writing alongside Friedman in the same forum, framed the goal in kindred terms as *escaping* politics rather than winning it. Friedman presents seasteading as a proposal — one he concedes is "far from certain to succeed" — whose two great risks he names as the expense and danger of the marine environment and the chance that states will interfere.
 
 ## The network state
 
@@ -31,7 +31,7 @@ Balaji Srinivasan's 2022 *The Network State* attacks the same problem from the o
 
 ## The megapolitical case
 
-Both projects rest on the thesis of [[the-sovereign-individual|The Sovereign Individual]] and its account of [[megapolitics|megapolitics]]: that technology sets the returns to violence, and that the microchip and strong cryptography are lowering those returns, eroding the economies of scale that made the large nation-state efficient. As wealth becomes mobile and much of it moves into the [[the-cybereconomy|cybereconomy]], Davidson and Rees-Mogg argue, jurisdictions must compete for it on commercial terms, and governments that once behaved like protection rackets will be forced into the posture of service providers:
+Neither Friedman's essay nor Srinivasan's definitional excerpts cite [[the-sovereign-individual|The Sovereign Individual]] directly, but both converge on the exit and jurisdictional-competition logic Davidson and Rees-Mogg derive from [[megapolitics|megapolitics]]: that technology sets the returns to violence, and that the microchip and strong cryptography are lowering those returns, eroding the economies of scale that made the large nation-state efficient. As wealth becomes mobile and much of it moves into the [[the-cybereconomy|cybereconomy]], Davidson and Rees-Mogg argue, jurisdictions must compete for it on commercial terms, and governments that once behaved like protection rackets will be forced into the posture of service providers:
 
 > Governments will ultimately have little choice but to treat populations in territories they serve more like customers, and less in the way that organized criminals treat the victims of a shakedown racket.
 >
@@ -46,7 +46,7 @@ In the texts themselves, both are put forward as programs to be built rather tha
 ## See Also
 
 - [[jurisdictional-competition|Jurisdictional Competition]] - the market-for-governance pressure both projects try to create
-- [[the-sovereign-individual|The Sovereign Individual]] - the book whose forecast of jurisdictional competition underwrites both
+- [[the-sovereign-individual|The Sovereign Individual]] - the book whose forecast of jurisdictional competition parallels both projects
 - [[megapolitics|Megapolitics]] - technology and the returns to violence, the deep driver behind the thesis
 - [[the-cybereconomy|The Cybereconomy]] - the mobile, online wealth that forces jurisdictions to compete
 - [[crypto-anarchy|Crypto Anarchy]] - the parallel-economy wing of the exit tradition the network state builds on

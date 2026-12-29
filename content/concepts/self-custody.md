@@ -4,8 +4,8 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-07-03
-updated: 2026-11-23
-verified: 2026-07-03
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [self-custody, private-keys, bitcoin, censorship-resistance, bearer-asset, custodial, not-your-keys, cypherpunk, hard-money]
 aliases: [Self-Custody, self custody, not your keys not your coins, private key custody, non-custodial, hold your own keys]
 short: "Holding your own private keys rather than trusting a custodian. The slogan — not your keys, not your coins — names the precondition for the censorship and seizure resistance Bitcoin offers — the step a great many users skip."
@@ -37,7 +37,7 @@ The custody gap is the strongest empirical point in the critique of crypto's pol
 
 - [[bitcoin|Bitcoin]] - the bearer asset that can be held with or without a custodian
 - [[censorship-resistance|Censorship Resistance]] - the property that holds only for self-custodied coins
-- [[hard-money|Hard Money]] - the sound-money property likewise conditional on holding one's own keys
+- [[hard-money|Hard Money]] - resistance to supply expansion — a protocol property distinct from custody-dependent censorship resistance
 - [[trusted-third-parties-as-security-holes|Trusted Third Parties Are Security Holes]] - the custodian that self-custody removes
 - [[byzantine-generals-and-double-spending|The Byzantine Generals Problem and Double-Spending]] - the consensus that lets a coin exist without an issuer to custody it
 - [[digital-cash-history|Digital Cash History]] - the custodial designs whose single points of failure Bitcoin made avoidable
