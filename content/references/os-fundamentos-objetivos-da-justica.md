@@ -3,8 +3,8 @@ title: "Os Fundamentos Objetivos da Justiça"
 volatility: warm
 category: reference
 created: 2026-08-11
-updated: 2026-08-12
-verified: 2026-08-11
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [legal-theory, natural-law, self-ownership, property-rights, contract, restitution, private-law, arbitration, anarcho-capitalism, portuguese]
 aliases: [The Objective Foundations of Justice, Fundamentos Objetivos da Justiça]
 confidence: low
@@ -92,3 +92,6 @@ The raw source is the complete text — prologue, twenty-one chapters across fou
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - complete text of the treatise, fetched from the authors' public Notion page
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Rothbard's homesteading, parental-rights, and proportional-punishment positions contrasted with the treatise
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - Ch. V, labour-mixing and original appropriation
+- [Hoppe, The Economics and Ethics of Private Property (Full Text)](https://cdn.mises.org/Economics%20and%20Ethics%20of%20Private%20Property%20Studies%20in%20Political%20Economy%20and%20Philosophy_3.epub) - argumentation ethics grounding self-ownership in what arguing presupposes

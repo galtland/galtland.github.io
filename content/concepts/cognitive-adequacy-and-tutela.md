@@ -4,8 +4,8 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-08-11
-updated: 2026-08-12
-verified: 2026-08-11
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [consent, contract, legal-capacity, guardianship, children, self-ownership, autonomy, legal-theory]
 aliases: [Principle of Cognitive Adequacy, cognitive adequacy, tutela, adequação cognitiva, guardianship]
 confidence: low
@@ -67,7 +67,7 @@ Tutela is bounded in scope and duration by the incapacity that justifies it: par
 
 ## What it settles, and what it doesn't
 
-Against the tradition, this is a distinctive combination. Rothbard's treatment of children is among the most criticised parts of his system precisely because it derives strong parental rights from self-ownership while denying any positive obligation; the tutela construction reaches parental authority without ownership of the child, gets a non-abandonable original position out of the objective fact of parenthood, and keeps the ward's rights formally intact throughout. It generalises, too: the same apparatus handles dementia, disability and the sophisticated-investor problem without a separate doctrine for each.
+Against the tradition, this is a distinctive combination. In [[the-ethics-of-liberty|The Ethics of Liberty]] (Ch. 14), [[murray-n-rothbard|Rothbard]] derives parental trustee-ownership from self-ownership while denying any positive legal obligation on parents to support a child; the tutela construction reaches parental authority without ownership of the child, gets a non-abandonable original position out of the objective fact of parenthood, and keeps the ward's rights formally intact throughout. It generalises, too: the same apparatus handles dementia, disability and the sophisticated-investor problem without a separate doctrine for each.
 
 What it does not settle is enforcement against the vacancy it permits. If no one accepts derived tutela, the book allows the position to remain unfilled, and an incapacitated person with no guardian has rights that no one is competent to exercise. The authors treat that as a consequence of refusing to impose duties on non-consenting third parties — the same conclusion Rothbard reaches by a different route, and open to the same objection.
 
@@ -87,3 +87,4 @@ The act-relative standard also has an obvious cost the book does not price: it t
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 4 and 5, on consent, autonomy, capacity and guardianship; Chapter 11 for the guardian's liability
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 14 ("Children and Rights"), on parental trustee-ownership and the absence of positive legal obligations

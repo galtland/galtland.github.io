@@ -1649,7 +1649,7 @@ Tutela is bounded in scope and duration by the incapacity that justifies it: par
 
 ## What it settles, and what it doesn't
 
-Against the tradition, this is a distinctive combination. Rothbard's treatment of children is among the most criticised parts of his system precisely because it derives strong parental rights from self-ownership while denying any positive obligation; the tutela construction reaches parental authority without ownership of the child, gets a non-abandonable original position out of the objective fact of parenthood, and keeps the ward's rights formally intact throughout. It generalises, too: the same apparatus handles dementia, disability and the sophisticated-investor problem without a separate doctrine for each.
+Against the tradition, this is a distinctive combination. In [[the-ethics-of-liberty|The Ethics of Liberty]] (Ch. 14), [[murray-n-rothbard|Rothbard]] derives parental trustee-ownership from self-ownership while denying any positive legal obligation on parents to support a child; the tutela construction reaches parental authority without ownership of the child, gets a non-abandonable original position out of the objective fact of parenthood, and keeps the ward's rights formally intact throughout. It generalises, too: the same apparatus handles dementia, disability and the sophisticated-investor problem without a separate doctrine for each.
 
 What it does not settle is enforcement against the vacancy it permits. If no one accepts derived tutela, the book allows the position to remain unfilled, and an incapacitated person with no guardian has rights that no one is competent to exercise. The authors treat that as a consequence of refusing to impose duties on non-consenting third parties — the same conclusion Rothbard reaches by a different route, and open to the same objection.
 
@@ -1669,6 +1669,7 @@ The act-relative standard also has an obvious cost the book does not price: it t
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 4 and 5, on consent, autonomy, capacity and guardianship; Chapter 11 for the guardian's liability
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 14 ("Children and Rights"), on parental trustee-ownership and the absence of positive legal obligations
 
 ---
 
@@ -2593,6 +2594,8 @@ The book does not answer this. Its one structural argument of the right shape �
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 3 and 6, on individuation, delimitation, and the origin of property
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapters 6, 10, and 11, on homesteading by transformation/first use and illegitimate land claims
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - Chapter V (§27), labour-mixing and the "enough, and as good" proviso
 
 ---
 
@@ -3386,7 +3389,7 @@ Its measure is the **Factual Impact of the Externality**: the degree of objectiv
 
 Effects are then sorted by the right affected: no relevant legal harm (seeing a neighbour's construction, hearing ordinary sounds); reduced use of property (excessive noise, invasive lighting, persistent vibration); patrimonial damage (contaminated water, pollution degrading buildings or crops); and harm to physical integrity or life. The decisive question is never annoyance but whether an objective alteration of another's sphere occurred.
 
-A **priority principle** completes it: an externality already objectively present in an environment forms part of that reality, so someone who buys a house next to a church that rings its bells acquires it with the bells. But priority is not a licence to expand — an existing activity has no right to increase its externality indefinitely, and a significant change in its character is assessed afresh. This is close to the coming-to-the-nuisance reasoning familiar from Rothbardian treatments of pollution, derived here from the delimitation of spheres rather than from homesteaded easements.
+A **priority principle** completes it: an externality already objectively present in an environment forms part of that reality, so someone who buys a house next to a church that rings its bells acquires it with the bells. But priority is not a licence to expand — an existing activity has no right to increase its externality indefinitely, and a significant change in its character is assessed afresh. This parallels the libertarian homesteaded-easement treatment of pollution — where a prior operator homesteads the right to continue an existing level of activity without gaining a licence to expand or alter it — derived here from the delimitation of spheres rather than from homesteaded easements.
 
 ## See Also
 
@@ -3402,6 +3405,8 @@ A **priority principle** completes it: an externality already objectively presen
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 8, 9 and 10, on externalities, defence of the juridical sphere, and the factual potential of harm
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 12 ("Self-Defense") and Chapter 13 ("Punishment and Proportionality"), on proportionality in defensive force
+- [Busting Myths About the State and the Libertarian Alternative (Full Text)](https://cdn.mises.org/Busting_Myths_about_the_State.epub) - prior-homesteading easement rule for pollution and non-expansion of prior activity
 
 ---
 
@@ -9459,6 +9464,7 @@ Three are worth stating plainly, and the book answers none of them fully.
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 12 and 16, on reparation, liability, insolvency and the Restitution Centres
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 13 ("Punishment and Proportionality"), on rights-forfeiture and proportional retribution alongside restitution
 
 ---
 
@@ -18207,6 +18213,9 @@ The raw source is the complete text — prologue, twenty-one chapters across fou
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - complete text of the treatise, fetched from the authors' public Notion page
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Rothbard's homesteading, parental-rights, and proportional-punishment positions contrasted with the treatise
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - Ch. V, labour-mixing and original appropriation
+- [Hoppe, The Economics and Ethics of Private Property (Full Text)](https://cdn.mises.org/Economics%20and%20Ethics%20of%20Private%20Property%20Studies%20in%20Political%20Economy%20and%20Philosophy_3.epub) - argumentation ethics grounding self-ownership in what arguing presupposes
 
 ---
 

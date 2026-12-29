@@ -4,8 +4,8 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-08-11
-updated: 2026-08-11
-verified: 2026-08-11
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [self-defense, proportionality, aggression, externalities, nuisance, legal-theory, nonaggression, burden-of-proof]
 aliases: [Potencial Factual de Dano, factual potential of harm, Impacto Factual da Externalidade, factual impact of externality]
 confidence: low
@@ -68,7 +68,7 @@ Its measure is the **Factual Impact of the Externality**: the degree of objectiv
 
 Effects are then sorted by the right affected: no relevant legal harm (seeing a neighbour's construction, hearing ordinary sounds); reduced use of property (excessive noise, invasive lighting, persistent vibration); patrimonial damage (contaminated water, pollution degrading buildings or crops); and harm to physical integrity or life. The decisive question is never annoyance but whether an objective alteration of another's sphere occurred.
 
-A **priority principle** completes it: an externality already objectively present in an environment forms part of that reality, so someone who buys a house next to a church that rings its bells acquires it with the bells. But priority is not a licence to expand — an existing activity has no right to increase its externality indefinitely, and a significant change in its character is assessed afresh. This is close to the coming-to-the-nuisance reasoning familiar from Rothbardian treatments of pollution, derived here from the delimitation of spheres rather than from homesteaded easements.
+A **priority principle** completes it: an externality already objectively present in an environment forms part of that reality, so someone who buys a house next to a church that rings its bells acquires it with the bells. But priority is not a licence to expand — an existing activity has no right to increase its externality indefinitely, and a significant change in its character is assessed afresh. This parallels the libertarian homesteaded-easement treatment of pollution — where a prior operator homesteads the right to continue an existing level of activity without gaining a licence to expand or alter it — derived here from the delimitation of spheres rather than from homesteaded easements.
 
 ## See Also
 
@@ -84,3 +84,5 @@ A **priority principle** completes it: an externality already objectively presen
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 8, 9 and 10, on externalities, defence of the juridical sphere, and the factual potential of harm
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 12 ("Self-Defense") and Chapter 13 ("Punishment and Proportionality"), on proportionality in defensive force
+- [Busting Myths About the State and the Libertarian Alternative (Full Text)](https://cdn.mises.org/Busting_Myths_about_the_State.epub) - prior-homesteading easement rule for pollution and non-expansion of prior activity

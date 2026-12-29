@@ -4,8 +4,8 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-08-11
-updated: 2026-08-12
-verified: 2026-08-11
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [property-rights, original-appropriation, homesteading, delimitation, individualization, legal-theory, self-ownership, boundaries]
 aliases: [delimitation, objective delimitation, delimitação, individualization]
 confidence: low
@@ -67,3 +67,5 @@ The book does not answer this. Its one structural argument of the right shape �
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 3 and 6, on individuation, delimitation, and the origin of property
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapters 6, 10, and 11, on homesteading by transformation/first use and illegitimate land claims
+- [Locke, Second Treatise of Government (Full Text)](https://www.gutenberg.org/ebooks/7370) - Chapter V (§27), labour-mixing and the "enough, and as good" proviso

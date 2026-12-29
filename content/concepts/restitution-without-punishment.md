@@ -4,8 +4,8 @@ volatility: warm
 category: concept
 type: concept
 created: 2026-08-11
-updated: 2026-08-12
-verified: 2026-08-11
+updated: 2026-12-29
+verified: 2026-12-29
 tags: [restitution, punishment, criminal-justice, liability, insolvency, prisons, legal-theory, retribution]
 aliases: [Centros de Restituição, Restitution Centres, restitution centers, punishment as a legal category]
 confidence: low
@@ -79,3 +79,4 @@ Three are worth stating plainly, and the book answers none of them fully.
 ## Sources
 
 - [Os Fundamentos Objetivos da Justiça](https://easy-spot-fb6.notion.site/Os-Fundamentos-Objetivos-da-Justi-a-39b0f2b3d35c80f6ba28d56de2f902ed) - Chapters 12 and 16, on reparation, liability, insolvency and the Restitution Centres
+- [Rothbard, The Ethics of Liberty (Full Text)](https://cdn.mises.org/The%20Ethics%20of%20Liberty.epub) - Chapter 13 ("Punishment and Proportionality"), on rights-forfeiture and proportional retribution alongside restitution
